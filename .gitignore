@@ -1,0 +1,28 @@
+# Local environments and tools
+.venv/
+tooling/
+tools/
+patch/
+
+# Generated Unity assets and test copies
+manual-preview/
+test-data-*/
+backup-*/
+backup-*/
+*_backup_*/
+
+# Local/game binary archives
+*.zip
+*.7z
+*.rar
+*.exe
+*.dll
+*.pdb
+*.resource
+*.assets
+*.resS
+
+# Generated logs and caches
+*.log
+__pycache__/
+.pytest_cache/

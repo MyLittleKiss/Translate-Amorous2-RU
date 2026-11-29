@@ -1,0 +1,116 @@
+import csv
+import re
+from pathlib import Path
+p=Path(__file__).parent
+fix={
+", or ":", или ",
+"Are you sure you want to delete these file(s)? This operation cannot be undone.":"Вы уверены, что хотите удалить эти файлы? Это действие нельзя отменить.",
+"Available Points: ":"Доступные очки: ",
+"Got item ":"Получен предмет ",
+"hi im citrine":"Привет, я Цитрин.",
+"im seth":"Я Сет.",
+"lorem ipsm etcetera lorem ipsm etcetera lorem ipsm etcetera lorem ipsm etcetera lorem ipsm etcetera ":"текст-заполнитель",
+"Meet and encounter multiple exotic characters across the island in our dating adventure. ":"Путешествуй по острову, знакомься с необычными персонажами и ходи на свидания. ",
+"Message text":"Текст сообщения",
+"reward:20, explorable ":"награда: 20, доступно для исследования ",
+"These file(s) already exist. Do you want to replace them?":"Эти файлы уже существуют. Заменить их?",
+"This file needs to exist during editor sessions.\nIt gives pointer for the optimizers settings file generator.":"Этот файл должен существовать во время работы редактора.\nОн используется генератором настроек оптимизатора.",
+"WORK ":"РАБОТА ",
+"They haven’t met me—I’m just selectively warm.":"Они просто ещё не встречали меня — я бываю тёплым, когда сам этого хочу.",
+"Real girls like me beat high heels any day.":"Такие настоящие девчонки, как я, в любой день дадут фору высоким каблукам.",
+"Try a short timing interlude.":"Попробуй короткую паузу на синхронизацию.",
+"Deal. No performance, no perfect lines. Just us.":"Договорились. Никаких представлений и идеальных реплик. Только мы — ненадолго.",
+"Coby's tiny detour had palm trees, ocean glare, and roughly a thousand people who all looked rehearsed at being comfortable in public.":"Небольшой крюк Коби привёл нас к пальмам, морскому блеску и примерно тысяче людей, которые будто репетировали, как непринуждённо вести себя на публике.",
+"I’m not rude. I’m just conserving energy.":"Я не грублю. Просто экономлю энергию.",
+"You’re way quieter in person. I was starting to think all that confidence was autocorrect.":"Вживую ты куда тише. Я уже думал, что всю твою уверенность обеспечивала автозамена.",
+"You caught me before I warmed up.":"Ты застал меня врасплох, я ещё не успел разогреться.",
+"I'm better with a keyboard.":"С клавиатурой у меня лучше получается.",
+"I was hoping you forgot those.":"Я надеялся, что ты уже об этом забыл.",
+"Oh, good. I was worried I had to reboot you myself.":"А, вот и отлично. Я уж думал, придётся тебя перезагрузить.",
+"That's fine. I'll speak fluent keyboard until you catch up.":"Без проблем. Буду говорить на языке клавиатуры, пока ты не освоишься.",
+"I met a sheep boy in VIP once.":"Однажды в VIP я встретил парня-овцу.",
+"pool parties… attract the same drama":"Замечал, что вечеринки у бассейна всегда притягивают одну и ту же драму? Всё по расписанию, только напитки хуже.",
+"maybe try... not":"Я не грублю. Но если собираешься продолжать, может… не надо.",
+"bottle service":"Казалось бы, богине должны приносить бутылки по первому слову, но нет — даже VIP нужен штамп.",
+"go baptize yourself in the shallow end":"Либо скажи что-нибудь стоящее моего времени, либо иди плескайся на мелководье.",
+"charging rent for all this attention":"Если поймаю тебя на украдкой брошенных взглядах, начну брать плату за аренду этого внимания.",
+"I get overwhelmed with too much talking":"Извини, я не специально тебя игнорирую — просто от слишком долгих разговоров у меня перегруз.",
+"meet the local cast":"отправляйтесь в Amorous и познакомьтесь с местными обитателями",
+"Right drag to orbit. Middle drag to pan. Scroll to zoom. Hold right + WASD / Q/E to move.":"Зажмите правую кнопку и вращайте модель. Средняя кнопка — панорамирование. Колесо — масштаб. Правая кнопка + WASD/QE — перемещение.",
+"parents trap you with polite questions":"Хочу показать тебе пляж, пока родители не поймали тебя в плен вежливыми расспросами.",
+"I’m beginning to wonder.":"Я уже начинаю сомневаться.",
+"He is. That's the problem and the charm.":"Так и есть. В этом одновременно и проблема, и его очарование.",
+"Sweetie, breathe before you injure yourself.":"Милый, дыши, пока не покалечился.",
+"Then say that before the bird combusts trying to impress you.":"Тогда скажи это сейчас, пока птица не сгорела, пытаясь тебя впечатлить.",
+"There is so much stuff to do, don't leave yet!":"Здесь ещё столько всего можно сделать — не уходи пока!",
+"Most people come here to get wrecked. Me? I come to wreck expectations.":"Большинство приходит сюда, чтобы оторваться. А я? Я прихожу рушить чужие ожидания.",
+"My social battery’s got like… 2% left.":"Моя социальная батарейка почти разряжена… осталось процента два.",
+"Please pretend I was mysterious.":"Сделай вид, будто я просто загадочно исчез.",
+"This place is a cesspool of desperate faces.":"Это место — настоящая помойка из отчаявшихся лиц.",
+"I’m just selectively warm.":"Я просто проявляю тепло выборочно.",
+"Make it worth my venom.":"Если хочешь моего внимания — постарайся пережить мой яд.",
+"Who doesn't want to feel a little feral for a night?":"Кому не хочется хоть на одну ночь почувствовать себя диким зверем?",
+"If I catch you sneaking glances, I’m gonna start charging rent.":"Если поймаю тебя на украдкой брошенных взглядах, начну брать плату за аренду этого зрелища.",
+"We should totally \"Dance\" in the private booths.":"Нам определённо стоит «потанцевать» в приватной кабинке.",
+"Look, I’m not your therapist. Figure it out yourself.":"Я тебе не психотерапевт. Разбирайся сам.",
+"Some of my best hookups come from the numbers left on bathroom stalls.":"Некоторые из моих лучших интрижек начались с номеров, оставленных на стенах туалета.",
+"I’ve got the ripples. Watch long enough and you’ll feel them in your chest.":"А у меня — волны. Посмотришь достаточно долго и почувствуешь их грудью.",
+"No performance, no perfect lines. Just us.":"Без выступлений и заученных фраз. Только мы.",
+"We can check in, change our minds...":"Мы можем сверяться друг с другом, передумывать и всё равно хорошо проводить время вместе.",
+"Nicely done. I like the way you listen, then make the moment your own.":"Отлично. Мне нравится, как ты слушаешь, а потом привносишь в момент что-то своё.",
+"Cash! Look who finally escaped the airport!":"Кэш! Только посмотри, кто наконец сбежал из аэропорта!",
+"Fresh meat?":"Новенький?",
+"Prisma! This is the roommate I told you about.":"Призма! Это тот самый сосед, о котором я тебе рассказывал.",
+"hi im citrine":"Привет, я Цитрин.",
+"im seth":"Я Сет.",
+"InputMapper Settings":"Настройки управления",
+"ARE YOU SURE YOU WANT TO SAVE AND EXIT TO THE MAIN MENU?":"СОХРАНИТЬ И ВЫЙТИ В ГЛАВНОЕ МЕНЮ?",
+"ARE YOU SURE? YOUR CURRENT AUTO-SAVE WILL BE OVERWRITTEN.":"Вы уверены? Текущее автосохранение будет перезаписано.",
+"Got item":"Получен предмет",
+"Stats: Passive (Studying Minigame takes 1 less day to complete)":"Эффект: учебная мини-игра занимает на 1 день меньше",
+"Stats: Commutes consume 1 less energy":"Эффект: поездки отнимают на 1 единицу энергии меньше",
+"Stats: Commutes consume 2 less energy":"Эффект: поездки отнимают на 2 единицы энергии меньше",
+"Stats: Commutes consume no energy":"Эффект: поездки не расходуют энергию",
+"Choose the preferred draw distance. Might wanna keep it low if you have a potato.":"Выберите дальность прорисовки. На слабом компьютере установите небольшое значение.",
+"Choose the preferred FOV. You might wanna increase this if you have a wide monitor.":"Выберите угол обзора. На широком мониторе его можно увеличить.",
+"Enable or disable in-game tutorials that tries to teach you how to play.":"Включить или выключить внутриигровые подсказки.",
+"Enable or disable in-game HUD. You won't able to see your stats and other information.":"Включить или выключить внутриигровой интерфейс.",
+"You can now passively heal!":"Теперь здоровье восстанавливается постепенно!",
+"You've learned what's trash and what's not. Better loot with every tier.":"Теперь ты отличаешь мусор от ценной добычи. Каждый уровень улучшает добычу.",
+"Go to Amorous Tonight":"Отправиться в Amorous сегодня вечером",
+"Replace this character's saved appearance and painted textures?":"Заменить сохранённый внешний вид и раскраску этого персонажа?",
+"You ever dance so hard you forget your own name?":"Бывало, так отплясывал, что забывал собственное имя? Кажется, я только что запомнил твоё.",
+"I swim where the bass drops…":"Я там, где грохочут басы и расплываются огни. Сегодня этот поток вынес меня к тебе.",
+"striking up a convo":"завязать разговор",
+"calling dibs on the last slice":"заберу себе последний кусок",
+"SHARK SHACK JOB":"РАБОТА В АКУЛЬЕЙ ХИЖИНЕ",
+"- Chance for bike be stolen (If owned)\n- <sprite=\"StatsEmoji\" name=\"inventory\"> reduced by 2\n- <sprite=\"StatsEmoji\" name=\"stamina\"> reduced by 2\n- Cannot train or work from home\n- Cannot advance certain date paths that require a visit to your home":"- Велосипед могут украсть (если он у тебя есть)\n- <sprite=\"StatsEmoji\" name=\"inventory\"> уменьшается на 2\n- <sprite=\"StatsEmoji\" name=\"stamina\"> уменьшается на 2\n- Нельзя тренироваться и работать дома\n- Некоторые ветки свиданий требуют посещения дома и недоступны",
+"+ Unlocks the ability to buy a car\n+ <sprite=\"StatsEmoji\" name=\"inventory\"> expanded by 2 slots\n+ 2 <sprite=\"StatsEmoji\" name=\"stamina\"> bar segments\n+ Unlock certain date paths":"+ Открывает возможность купить машину\n+ <sprite=\"StatsEmoji\" name=\"inventory\"> увеличивается на 2 ячейки\n+ +2 сегмента шкалы <sprite=\"StatsEmoji\" name=\"stamina\">\n+ Открывает некоторые ветки свиданий",
+"- Cannot do activities past 9pm on weekdays\n- Chance to consume x2 <sprite=\"StatsEmoji\" name=\"stamina\"> initiating tasks at home":"- По будням нельзя заниматься делами после 21:00\n- При начале дел дома есть шанс потратить вдвое больше <sprite=\"StatsEmoji\" name=\"stamina\">",
+"+ Can do advanced training from home\n+ <sprite=\"StatsEmoji\" name=\"inventory\"> by 2 slots\n+ 2 additional <sprite=\"StatsEmoji\" name=\"stamina\"> bar segments":"+ Можно проходить продвинутое обучение дома\n+ <sprite=\"StatsEmoji\" name=\"inventory\"> увеличивается на 2 ячейки\n+ 2 дополнительных сегмента шкалы <sprite=\"StatsEmoji\" name=\"stamina\">",
+"+ Can do intermediate training from home\n+ <sprite=\"StatsEmoji\" name=\"inventory\"> by 2 slots\n+ 2 <sprite=\"StatsEmoji\" name=\"stamina\"> bar segments\n+ Bonus score to dates that occur from home":"+ Можно проходить промежуточное обучение дома\n+ <sprite=\"StatsEmoji\" name=\"inventory\"> увеличивается на 2 ячейки\n+ 2 сегмента шкалы <sprite=\"StatsEmoji\" name=\"stamina\">\n+ Бонус к очкам за свидания дома",
+"A fun-loving, energetic blue jay who loves music, dancing, and hanging out with friends at the club. Always ready for a good time!":"Весёлый и энергичный голубой сойка, который любит музыку, танцы и встречи с друзьями в клубе. Он всегда готов отлично провести время!",
+"A dense, fudgy chocolate square. The sugar provides a solid boost to your stamina, while the rich cocoa acts as a mild aphrodisiac.":"Плотный шоколадный квадратик с тягучей начинкой. Сахар хорошо восполняет выносливость, а насыщенное какао действует как лёгкий афродизиак.",
+"Effects spiritual, altruistic and abstract activities. High Mindfulness can offer more romantic points per date (Date EXP) and will reveal personality stats of your date by selecting unique, emotional dialogue responses. May be offputting to more emotionally distant characters who need more time to open up.":"Влияет на духовные, альтруистические и абстрактные занятия. Высокая Осознанность приносит больше очков романтики за свидание и раскрывает черты партнёра при выборе особых эмоциональных реплик. Может оттолкнуть эмоционально закрытых персонажей, которым нужно больше времени, чтобы раскрыться.",
+"White Picket Fence":"Белый частокол",
+"Stamina XP":"Опыт выносливости",
+"Mindfulness":"Осознанность",
+"Stats: Commutes consume 1 less energy":"Характеристики: поездки расходуют на 1 единицу энергии меньше",
+"Description: A lightweight road bike. It cuts down travel time and physical exertion compared to walking, saving a bit of your stamina for important tasks.":"Описание: лёгкий шоссейный велосипед. По сравнению с ходьбой он сокращает время в пути и физическую нагрузку, сохраняя выносливость для важных дел.",
+}
+rows=[]
+with (p/'Auto-RU.tsv').open(encoding='utf-8-sig',newline='') as f: rows=list(csv.reader(f,delimiter='\t'))
+for row in rows[1:]:
+    if len(row)>=2:
+        if 'source.stat[' in row[0] or 'table.current[' in row[0]:
+            row[1]=row[0]
+        elif row[0] in fix: row[1]=fix[row[0]]
+        elif row[0].startswith("Coby is the Player's energetic and flirtatious stepbrother"):
+            row[1]="Коби — энергичный и флиртующий сводный брат игрока, который всегда готов вытащить его из зоны комфорта и отправиться в ночную жизнь клуба Amorous. Несмотря на уверенность и обаяние, Коби не раз переживал неудачные романы: его бросали и им манипулировали. Его открытость к отношениям заметна даже в дальних отношениях с парнем, который не возражает против его приключений, пока находится далеко.\n\nКоби ведёт себя игриво и любит поддразнивать, но втайне испытывает чувства к игроку и долго не решается перейти границы. Если игрок ответит взаимностью, Коби признаётся, что давно влюблён. Их связь не кровосмесительна, поскольку игрок приёмный, но всё равно остаётся социально неоднозначной.\n\nКаковы бы ни были решения игрока, Коби остаётся заботливым и настойчивым человеком, который всегда подталкивает его рисковать и получать удовольствие от жизни."
+        original_tokens=re.findall(r'\{[^}]+\}|\[[^\]]+\]',row[0])
+        for token in original_tokens:
+            if ('QUEST:' in token or 'CHAPTER' in token or '$' in token or
+                any(x in token for x in ('cores','level ##','Platform','Active:','W / S','LMB','RMB','MMB','Scroll','ESC'))):
+                row[1]=re.sub(r'\{[^}]+\}|\[[^\]]+\]',lambda m: token if m.group(0)!=token else m.group(0),row[1],count=1)
+with (p/'Auto-RU.tsv').open('w',encoding='utf-8-sig',newline='') as f: csv.writer(f,delimiter='\t').writerows(rows)
+print('quality fixes:',len(fix))

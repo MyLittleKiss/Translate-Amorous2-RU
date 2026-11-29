@@ -1,0 +1,1704 @@
+﻿Оригинал	Перевод
+InputMapper Settings	Настройки управления
+Any Key	Любой ключ
+Arrow Keys	Клавиши со стрелками
+Up Arrow	Стрелка вверх
+Down Arrow	Стрелка вниз
+Left Arrow	Стрелка влево
+Right Arrow	Стрелка вправо
+Left Shift	Левый сдвиг
+L Shift	L сдвиг
+Right Shift	Правый сдвиг
+R Shift	Сдвиг R
+Left Ctrl	Левый Ctrl
+L Ctrl	Л Ctrl
+Right Ctrl	Правый Ctrl
+R Ctrl	R Ctrl
+Left Alt	Левый Alt
+L Alt	Л Альт
+Right Alt	Правый Alt
+R Alt	Р Альт
+Page Down	Страница вниз
+Page Up	Страница вверх
+Prnt Scrn	Прнт Скрн
+home	дом
+Scroll Lock	Блокировка прокрутки
+Caps Lock	Капс Лок
+Num Lock	Num Lock
+Num Enter	Число Введите
+Num /	Число /
+Num *	Число *
+Num +	Число +
+Num -	Число -
+Num Del	Нум Дель
+Num =	Число =
+Num 1	номер 1
+Num 2	номер 2
+Num 3	Номер 3
+Num 4	Номер 4
+Num 5	Номер 5
+Num 6	Номер 6
+Num 7	Номер 7
+Num 8	номер 8
+Num 9	Номер 9
+Num 0	Число 0
+Left Mouse Button	Левая кнопка мыши
+Right Mouse Button	Правая кнопка мыши
+Middle Mouse Button	Средняя кнопка мыши
+Forward Mouse Button	Кнопка мыши вперед
+Back Mouse Button	Назад Кнопка мыши
+Scroll Wheel	Колесо прокрутки
+Scroll Wheel Up	Колесо прокрутки вверх
+Scroll Up	Прокрутить вверх
+Scroll Wheel Down	Колесо прокрутки вниз
+Scroll Down	Прокрутите вниз
+Mouse X	Мышь Х
+Mouse Y	Мышь Y
+Mouse Up	Мышь вверх
+Mouse Down	Мышь вниз
+Mouse Left	Мышь влево
+Mouse Right	Мышь вправо
+Button East	Кнопка Восток
+Button South	Кнопка Юг
+Button West	Кнопка Запад
+Button North	Кнопка Север
+Left Shoulder	Левое плечо
+Right Shoulder	Правое плечо
+Left Trigger	Левый триггер
+Right Trigger	Правый триггер
+DPad X	DPad X
+DPad Y	DPad Y
+DPad Up	DPad вверх
+DPad Down	DPad вниз
+DPad Left	DPad слева
+DPad Right	DPad вправо
+Left Stick	Левый джойстик
+Left Stick X	Левый джойстик X
+LS X	ЛС Х
+Left Stick Y	Левый джойстик Y
+LS Y	ЛС Ю
+Left Stick Up	Левая палка вверх
+LS Up	ЛС вверх
+Left Stick Down	Левый джойстик вниз
+LS Down	ЛС Вниз
+Left Stick Left	Левый джойстик влево
+LS Left	ЛС слева
+Left Stick Right	Левый джойстик Правый
+LS Right	ЛС Право
+Left Stick Press	Пресс левого джойстика
+LS Press	ЛС Пресс
+Right Stick	Правый джойстик
+Right Stick X	Правый джойстик X
+RS X	РС Х
+Right Stick Y	Правый джойстик Y
+RS Y	РС Ю
+Right Stick Up	Правая палка вверх
+RS Up	RS вверх
+Right Stick Down	Правый джойстик вниз
+RS Down	RS вниз
+Right Stick Left	Правый джойстик влево
+RS Left	RS слева
+Right Stick Right	Правый джойстик вправо
+RS Right	RS справа
+Right Stick Press	Пресс правым джойстиком
+RS Press	РС Пресс
+DualShock Controller	Контроллер DualShock
+PS4 Controller	Контроллер PS4
+DualSense Controller	Контроллер DualSense
+PS5 Controller	Контроллер PS5
+Xbox Controller	Контроллер Xbox
+DPad left	DPad слева
+Switch Pro Controller	Контроллер Switch Pro
+Stick X	Палка Х
+Stick Y	Палка Y
+Stick Up	Держись
+Stick Down	Придерживаться
+Stick Left	Палка влево
+Stick Right	Палка вправо
+, or	, или
+TND Upscaling	ТНД Апскейлинг
+Short Rounded	Короткие закругленные
+~~JAWSETS AND TONGUES~~	~~ЧЕЛЮСТИ И ЯЗЫКИ~~
+~~SPECIES MAWS~~	~~ВИДОВЫЕ ПАРУ~~
+~~ EXPRESSIONS ~~	~~ ВЫРАЖЕНИЯ ~~
+~~ MORPHING ~~	~~ МОРФИНГ ~~
+Large Balls	Большие Шары
+Small Balls	Маленькие шарики
+Large Side Swept	Большая боковая стреловидность
+Small Side Swept	Маленькая боковая стреловидность
+~~ GENERIC SHAPES ~~	~~ ОБЩИЕ ФОРМЫ ~~
+~~ JAWSETS ~~	~~ НАБОРЫ ~~
+~~RAPTOR TEETH~~	~~ЗУБЫ РАПТОРА~~
+Extra Long Cheeks	Очень длинные щеки
+Long Cheeks	длинные щеки
+Long Swept Back	Длинный стреловидный назад
+Small Cheeks	Маленькие щеки
+Swept Back Cheeks	Задвинутые назад щеки
+Swept Cheeks	Подметенные щеки
+~~ FACESHAPES ~~	~~ ФОРМА ЛИЦА ~~
+~~ PROTOGEN SHAPES ~~	~~ ФОРМЫ ПРОТОГЕНА ~~
+Curved Down	Изогнутый вниз
+Curved Up	Изогнутый вверх
+Base Feline	Базовый кошачий
+Large Canine	Большая собака
+Large Feline	Большая кошка
+Short Maw - Position	Короткая пасть — позиция
+Small Canine	Маленькая собака
+Small Feline	Маленькая кошка
+~BODY SHAPEKEYS~	~ФОРМА ТЕЛА~
+This is eye blinking trigger	Это триггер моргания глаз
+DynamicBone, Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	DynamicBone, Assembly-CSharp-firstpass, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+Enables or disables the dynamic bone based on blenshape key value	Включает или отключает динамическую кость на основе значения ключа blenshape.
+Paint Tools	Инструменты для рисования
+Description goes here	Описание здесь
+OFFLINE FRIENDS	ОФЛАЙН ДРУЗЬЯ
+Color Picker	Выбор цвета
+You can only edit this part in advanced mode! Please Press the button above.	Эту часть можно редактировать только в расширенном режиме! Пожалуйста, нажмите кнопку выше.
+Color Code	Цветовой код
+ONLINE FRIENDS	ОНЛАЙН ДРУЗЬЯ
+Brush Size	Размер кисти
+Color Paint Mode	Режим цветного рисования
+Part Name	Название детали
+GO AHEAD	ВПЕРЕД, ПРОДОЛЖАТЬ
+My Title	Мой титул
+Selected Item 0	Выбранный элемент 0
+Character Biography	Биография персонажа
+EXIT	ВЫХОД
+Profile Nickname	Профиль Никнейм
+Error Placeholder Text	Текст заполнителя ошибки
+In Menu	В меню
+Option A	Вариант А
+Mask Name	Имя маски
+Brush 1	Кисть 1
+Tag Text	Текст тега
+UnityEngine.Object, UnityEngine	UnityEngine.Объект, UnityEngine
+Xbox Right Stick Vertical	Правый джойстик Xbox, вертикальный
+Blur Strength	Сила размытия
+Sign Up to Login	Зарегистрируйтесь, чтобы войти
+Write the description of this section here	Напишите описание этого раздела здесь
+UnityEngine.GameObject, UnityEngine	UnityEngine.GameObject, UnityEngine
+UIManager, Assembly-CSharp	UIManager, Сборка-CSharp
+Part, Assembly-CSharp	Деталь, Сборка-CSharp
+Lines Smoothing	Сглаживание линий
+EventInvoker, Assembly-CSharp	EventInvoker, Сборка-CSharp
+Facial Hair	Волосы на лице
+Puffy Cheeks	Пухлые щеки
+Body Shape	Форма тела
+Apply Colors	Применить цвета
+BIND A KEY	ПРИВЯЗАТЬ КЛЮЧ
+PRESS A KEY TO RE-MAP {KEY_NAME}	НАЖМИТЕ КЛЮЧ, ЧТОБЫ ПЕРЕНАСТРОИТЬ {KEY_NAME}
+Michsky.UI.Shift.HorizontalSelector, Assembly-CSharp	Michsky.UI.Shift.HorizontalSelector, Сборка-CSharp
+Michsky.UI.Shift.MainPanelManager, Assembly-CSharp	Michsky.UI.Shift.MainPanelManager, Сборка-CSharp
+"Coby is the Player's energetic and flirtatious stepbrother, always ready to drag them out of their comfort zone and into the nightlife scene at Club Amorous. Despite his confidence and charm, Coby has had his fair share of romantic misfortunes, often finding himself dumped or manipulated. His open-minded approach to relationships is evident in his long-distance boyfriend, who doesn’t seem to mind Coby's escapades while he's away.
+
+While Coby maintains a playful and teasing attitude, he secretly harbors feelings for the Player, though he’s always been hesitant to cross any boundaries. If the Player chooses to pursue a relationship with him, Coby reveals that he's had a crush on them for a long time. Though their connection isn’t incestuous by blood—since the Player is adopted—their relationship still carries a social taboo.
+
+Regardless of the Player's choices, Coby remains a supportive and persistent figure in their life, always pushing them to take chances and enjoy themselves."	"Коби — энергичный и флиртующий сводный брат игрока, который всегда готов вытащить его из зоны комфорта и отправиться в ночную жизнь клуба Amorous. Несмотря на уверенность и обаяние, Коби не раз переживал неудачные романы: его бросали и им манипулировали. Его открытость к отношениям заметна даже в дальних отношениях с парнем, который не возражает против его приключений, пока находится далеко.
+
+Коби ведёт себя игриво и любит поддразнивать, но втайне испытывает чувства к игроку и долго не решается перейти границы. Если игрок ответит взаимностью, Коби признаётся, что давно влюблён. Их связь не кровосмесительна, поскольку игрок приёмный, но всё равно остаётся социально неоднозначной.
+
+Каковы бы ни были решения игрока, Коби остаётся заботливым и настойчивым человеком, который всегда подталкивает его рисковать и получать удовольствие от жизни."
+Dissolve to Normal	Растворить до нормального
+ARE YOU SURE YOU WANT TO SAVE AND EXIT TO THE MAIN MENU?	СОХРАНИТЬ И ВЫЙТИ В ГЛАВНОЕ МЕНЮ?
+Toggle Mask	Переключить маску
+PLAY {CHAPTER NAME}	ИГРАТЬ В {CHAPTER NAME}
+ARE YOU SURE? YOUR CURRENT AUTO-SAVE WILL BE OVERWRITTEN.	Вы уверены? Текущее автосохранение будет перезаписано.
+Option B	Вариант Б
+Option C	Вариант С
+CharacterCreatorUIManager, Assembly-CSharp	CharacterCreatorUIManager, Сборка-CSharp
+Paint Mode	Режим рисования
+ColorPaintPanelManager, Assembly-CSharp	ColorPaintPanelManager, Сборка-CSharp
+Only execute this input if the Content from Color Panel Advanced is interactable	Выполняйте этот ввод только в том случае, если содержимое расширенной цветовой панели является интерактивным.
+Increase Brush Size	Увеличить размер кисти
+Michsky.UI.Shift.ModalWindowManager, Assembly-CSharp	Michsky.UI.Shift.ModalWindowManager, Сборка-CSharp
+Michsky.UI.Shift.BlurManager, Assembly-CSharp	Michsky.UI.Shift.BlurManager, Сборка-CSharp
+Character_Creator.CharacterCreatorUINavigation, Assembly-CSharp	Персонаж_Creator.CharacterCreatorUINavigation, Сборка-CSharp
+Blend Shapes	Смешивание фигур
+Edit Name	Изменить имя
+Color Mode	Цветовой режим
+Decrease Brush Size	Уменьшить размер кисти
+ColorPicker, Assembly-CSharp	ColorPicker, Сборка-CSharp
+Benchpress Score:	Оценка по жиму лежа:
+setup post processing active state	настройка активного состояния постобработки
+Grant XP	Грант опыта
+Set Graphic Color to Score Color	Установите цвет графики для цвета оценки
+Buys and sells goods	Покупает и продает товары
+Dingo's Donuts	Пончики Динго
+Gizmo Label	Этикетка Гизмо
+Royal Mall Tower	Роял Молл Тауэр
+Hello World	Привет, мир
+Suits & Collars	Костюмы и воротники
+Tank Top	Майка
+Car End Position	Конечное положение автомобиля
+Car Start Positions	Стартовые позиции автомобиля
+TEST VN DIALOGUE	ТЕСТ ВН ДИАЛОГ
+Load VN Stage	Нагрузочная ступень ВН
+Dialogue Prefab	Диалоговый префаб
+END THE DAY?	КОНЕЦ ДНЯ?
+Sleeping will end the day, are you sure?	Сон завершит день, ты уверен?
+Nav Point	Навигационная точка
+Leaving the party already?	Уже уходишь с вечеринки?
+There is so much stuff to do, don't leave yet!	Здесь ещё столько всего можно сделать — не уходи пока!
+Just taking a walk around the city :)	Просто гуляю по городу :)
+Can't stay anymore, I'm getting tired already :/	Не могу больше оставаться, я уже устал :/
+What are you going to do?	Чем ты планируешь заняться?
+Hey this is a testing message	Привет, это тестовое сообщение
+All these messages will be logged in your smartphone	Все эти сообщения будут сохранены в вашем смартфоне.
+Just open it by pressing tab and going into the Messages or Contact app ;)	Просто откройте его, нажав Tab и зайдя в приложение «Сообщения» или «Контакты» ;)
+Thanks for the tip!	Спасибо за совет!
+You ever dance so hard you forget your own name? 'Cause I think I just remembered yours.	Ты когда-нибудь танцевал так усердно, что забывал свое имя? Потому что, кажется, я только что вспомнил о тебе.
+Careful—staring too long might get you pulled into something... wet and complicated.	Осторожно: слишком долгий взгляд может втянуть вас во что-то... влажное и сложное.
+I swim where the bass drops and the lights blur—tonight, that current pulled me to you.	Я плыву там, где окунь стихает и огни размыты — сегодня вечером это течение притянуло меня к тебе.
+Most people come here to get wrecked. Me? I come to wreck expectations.	Большинство приходит сюда, чтобы оторваться. А я? Я прихожу рушить чужие ожидания.
+They say sharks gotta keep moving or they die. Lucky for you, I never stop chasing what I want.	Говорят, акулы должны продолжать двигаться, иначе они умрут. К счастью для тебя, я никогда не перестаю гоняться за тем, чего хочу.
+Alright, you’ve officially talked to me more than my ex did in six months—take that as your cue.	Хорошо, официально ты разговаривал со мной больше, чем мой бывший за шесть месяцев — прими это как сигнал.
+Cool talk. Now go chase someone else’s tail, yeah?	Классный разговор. А теперь иди гоняйся за чьим-нибудь хвостом, да?
+Just to help me pass the time!	Просто чтобы помочь мне скоротать время!
+No way!	Ни за что!
+So... have you managed to get a drink for me?	Итак... тебе удалось принести мне выпить?
+Not yet...	Еще нет...
+Hey, I got a drink for you!	Эй, я принес для тебя выпить!
+No way! Thanks man!!!	Ни за что! Спасибо чувак!!!
+I owe you one man!	Я должен тебе одного человека!
+Hey man!	Эй, чувак!
+I've been standing here all day...	Я стою здесь весь день...
+Maybe you could get me a drink?	Может, ты принесешь мне выпить?
+I swear, I’m not lost—I just keep following wherever the prettiest lights take me.	Клянусь, я не заблудился — я просто продолжаю следовать туда, куда меня ведут самые красивые огни.
+You ever feel like you’re too small for the room… but also somehow the main character? No? Just me?	Вам когда-нибудь казалось, что вы слишком малы для этой комнаты… но также и как главный герой? Нет? Только я?
+I met a sheep boy in VIP once. He gave me a macaron and forgot my name in the same sentence. Iconic.	Однажды я встретил овчарку в VIP. Он дал мне макароны и забыл мое имя в том же предложении. Знаковый.
+I like to dance, but only until my feet hurt or someone offers snacks. Whichever comes first.	Я люблю танцевать, но только до тех пор, пока у меня не заболят ноги или пока кто-нибудь не предложит перекусить. Что наступит раньше.
+Everyone thinks I’m just cute, but honestly? I’m mostly just trying not to spill my drink again.	Все думают, что я просто милый, но если честно? В основном я просто стараюсь не пролить свой напиток снова.
+Um… not to be rude, but maybe give me a minute? My social battery’s got like… 2% left.	Эм… не хочу показаться грубым, но, может, дай мне минутку? У моей социальной батареи осталось около… 2%.
+Okay, I'm gonna go blend into the background now. Please pretend I was mysterious.	Хорошо, сейчас я сольюсь с фоном. Пожалуйста, притворись, что я загадочный.
+It’s not that I don’t like parties. I just like watching people lose their cool more than losing mine.	Дело не в том, что я не люблю вечеринки. Мне просто больше нравится наблюдать, как люди теряют самообладание, чем мое.
+Everyone rushing in like they’re not gonna be burnt out by 2 AM. Predictable is the new sexy, I guess.	Все спешат сюда, как будто они не сгорят к 2 часам ночи. Думаю, предсказуемость — это новая сексуальность.
+I light one cigarette and suddenly I’m the poster bird for “mysterious loner guy.” Works every time.	Я закуриваю одну сигарету и внезапно превращаюсь в рекламную птицу «таинственного одинокого парня». Работает каждый раз.
+Sometimes I come out here just to remind myself the night isn’t all glitter and desperation.	Иногда я прихожу сюда, чтобы напомнить себе, что ночь – это не только блеск и отчаяние.
+You’re not the first to try striking up a convo out here. Most don’t make it past “hey.”	Вы не первый, кто пытается устроить здесь сговор. Большинство не доходят до «эй».
+If I wanted small talk, I’d go inside and fake laugh at a stranger’s DJ playlist.	Если бы мне хотелось светской беседы, я бы зашел внутрь и притворно посмеялся над плейлистом незнакомого диджея.
+Cool. Now flap off.	Прохладный. Теперь откиньтесь.
+I’m not much of a drinker—just here to make sure my friends don’t end up texting their exes again.	Я не особо пью — просто здесь, чтобы убедиться, что мои друзья снова не пишут сообщения своим бывшим.
+If the bartender asks, I am having fun. Please don’t contradict me.	Если бармен спросит, мне будет весело. Пожалуйста, не противоречите мне.
+I offered to hold a girl’s purse and ended up emotional support for her entire group chat.	Я предложил подержать девушке сумочку и в итоге оказал эмоциональную поддержку на протяжении всего ее группового чата.
+I'm not awkward, I just take a bit longer to load in social situations. Like a really old game console.	Я не неуклюжий, просто мне нужно немного больше времени, чтобы загрузиться в социальных ситуациях. Как очень старая игровая консоль.
+Coby keeps trying to get me to dance. I keep telling him I’m built for slow walking and polite nodding.	Коби продолжает пытаться заставить меня танцевать. Я продолжаю говорить ему, что создан для медленной ходьбы и вежливых кивков.
+I'm flattered, really, but I’m running out of ways to sound interesting. Maybe check on someone cooler?	Честно говоря, я польщён, но у меня заканчиваются способы звучать интересно. Может, проверим кого-нибудь покруче?
+I'm gonna go stare at my drink now and pretend it’s texting me.	Сейчас я пойду смотреть на свой напиток и делать вид, что он мне пишет.
+I come up here when the crowd gets loud—somewhere to breathe without needing earplugs.	Я прихожу сюда, когда толпа становится шумной — где-нибудь, чтобы дышать без затычек для ушей.
+You ever notice how the pool parties always attract the same drama? Like clockwork, but with worse drinks.	Вы когда-нибудь замечали, что вечеринки у бассейна всегда вызывают один и тот же драматизм? Как часы, но с напитками похуже.
+I’m not here to mingle. Just to watch the night burn and remind myself I’m still standing.	Я здесь не для того, чтобы общаться. Просто чтобы посмотреть, как горит ночь, и напомнить себе, что я все еще стою.
+If you want a real conversation, try not to bring up your “epic night out” stories. Trust me, I’ve heard worse.	Если вы хотите настоящего разговора, постарайтесь не вспоминать свои «эпические истории о вечеринке». Поверьте мне, я слышал и хуже.
+Sometimes it’s nice to just sit by a fire and pretend the chaos below isn’t your life.	Иногда приятно просто посидеть у костра и притвориться, что хаос внизу — не твоя жизнь.
+Look, I’m not rude. But if you’re gonna keep talking, maybe try... not.	Смотри, я не груб. Но если ты собираешься продолжать говорить, может быть, попробуй... нет.
+Go find someone who actually wants to hear your stories, okay?	Иди и найди кого-нибудь, кто действительно хочет услышать твои истории, ладно?
+I don’t do small talk. If you want my time, make it worth my venom.	Я не веду светских разговоров. Если тебе нужно мое время, сделай его достойным моего яда.
+This place is a cesspool of desperate faces, don't you think?	Это место — помойная яма отчаявшихся лиц, вам не кажется?
+People say snakes are cold-blooded. They haven’t met me—I’m just selectively warm.	Люди говорят, что змеи хладнокровны. Они со мной не познакомились — я просто избирательно тепл.
+Who doesn't want to feel a little feral for a night?	Кому не хочется хоть на одну ночь почувствовать себя диким зверем?
+You’re talking a lot for someone who clearly has no idea who they’re dealing with.	Вы много говорите для человека, который явно понятия не имеет, с кем имеет дело.
+Slither away before I lose my patience—and trust me, you don’t want that.	Ускользай, пока я не потерял терпение — и поверь мне, ты этого не хочешь.
+I came for peace, not pool floaties shaped like dicks... yet here we are.	Я пришел за миром, а не за надувными матрасами в форме членов... и все же мы здесь.
+Most people here scream for attention. I prefer to whisper and let the curious lean in.	Большинство людей здесь кричат ​​о внимании. Я предпочитаю шептать и позволить любопытным приблизиться.
+"You’d think a goddess would get bottle service by default, but nooo—apparently, ""VIP"" still needs a stamp."	Можно было бы подумать, что богине по умолчанию предоставляется обслуживание бутылок, но нет, очевидно, «VIP» все еще нуждается в штампе.
+If you're trying to impress me, start by not dripping on my paws. Divine patience only goes so far.	Если ты пытаешься произвести на меня впечатление, для начала не капай мне на лапы. Божественное терпение ограничено.
+Zenith and Kane run this area like it's sacred ground. Makes sense—some of us belong on pedestals.	Зенит и Кейн управляют этой территорией, как будто это священная земля. Это имеет смысл: некоторые из нас занимают пьедесталы.
+Either say something worth my time, or go baptize yourself in the shallow end.	Либо скажи что-нибудь стоящее моего времени, либо иди крести себя на мелководье.
+The vibe is still immaculate—without you in it.	Атмосфера по-прежнему безупречна – без вас.
+Hey, bro, you know I’m just here to make sure you don’t embarrass yourself in public... but secretly love it, right?	Эй, братан, ты знаешь, что я здесь только для того, чтобы убедиться, что ты не поставишь себя в неловкое положение на публике... но втайне мне это нравится, верно?
+If I catch you sneaking glances, I’m gonna start charging rent for all this attention.	Если я поймаю на вас украдкой взгляды, я начну брать арендную плату за все это внимание.
+"You can try to play it cool, but you and me? We should totally ""Dance"" in the private booths."	Ты можешь попытаться вести себя круто, но ты и я? Нам следует тотально «Потанцевать» в частных кабинках.
+Keep up, or I’m calling dibs on the last slice of pizza when we get home.	Продолжайте в том же духе, или я откажусь от последнего куска пиццы, когда мы вернемся домой.
+Hoping I'll be your wing man again bro? Find someone to talk to! I'll be here if you need me.	Надеюсь, я снова буду твоим помощником, братан? Найдите с кем поговорить! Я буду здесь, если я тебе понадоблюсь.
+Go on, go find someone less distracting to bother. I believe in you! Or don’t and hang with me. I’m here all night.	Давай, найди кого-нибудь, кто меньше отвлекает. Я верю в тебя! Или не делай этого и оставайся со мной. Я здесь всю ночь.
+Smoke’s the only thing here that doesn’t pretend to be something it’s not.	Дым — единственное здесь, что не претендует на то, чем не является.
+I’m not interested in your drama—unless it’s the kind that keeps me entertained for longer than a cigarette.	Меня не интересуют ваши драмы, если только они не развлекают меня дольше, чем сигарета.
+Leather’s itchy, but it beats wearing someone else’s expectations.	Кожа вызывает зуд, но она лучше чужих ожиданий.
+You want a secret? The best stories are the ones nobody tells out loud.	Хочешь секрет? Лучшие истории — те, которые никто не рассказывает вслух.
+Look, I’m not your therapist. Figure it out yourself.	Я тебе не психотерапевт. Разбирайся сам.
+Cool story. Now, smoke break’s over—go make your own mess.	Классная история. А теперь перекур окончен — идите устраивайте себе бардак.
+You'd be surprised, some of my best hookups come from the numbers left on bathroom stalls.	Вы будете удивлены, но некоторые из моих лучших связей связаны с числами, оставленными на туалетных кабинках.
+Oh, uh, hi... I’m just… reading. But, if you want to talk, I’m… here? I guess?	Ох, привет... Я просто... читаю. Но если ты хочешь поговорить, я… здесь? Наверное?
+I like books because they don’t get mad when you spill your drink on them. Not that I’d know…	Мне нравятся книги, потому что они не злятся, когда на них проливаешь напиток. Не то чтобы я знал…
+This place is pretty loud, huh? I usually come up here when I need a break from all the noise.	Здесь довольно шумно, да? Обычно я прихожу сюда, когда мне нужно отдохнуть от шума.
+I’m not great at parties or talking, but I’m good at listening… if you want someone like that.	Я не очень хорош на вечеринках и в разговорах, но умею слушать… если тебе нужен такой человек.
+Sorry, I’m not ignoring you on purpose—I just get kinda overwhelmed with too much talking.	Извините, я не игнорирую вас специально — просто меня слишком много разговоров утомляет.
+Thanks for understanding. I’ll be over here if you need me.	Спасибо за понимание. Я буду здесь, если я тебе понадоблюсь.
+If you ever want a quiet spot, I know a few. No promises on the company, though.	Если вам когда-нибудь понадобится тихое место, я знаю несколько. Никаких обещаний по поводу компании, однако.
+Technically, I’m not watching, I’m just... observing for research. Like body language. For a story I’m writing.	Технически, я не смотрю, я просто... наблюдаю ради исследования. Как язык тела. Для истории, которую я пишу.
+Do you think they sanitize the pole after each dancer? Not that I’m—uh, not that I care. Hygiene’s just important, okay?	Думаете, они дезинфицируют пилон после каждого танцора? Не то чтобы меня… ну, не то чтобы меня это заботило. Гигиена просто важна, понимаешь?
+I brought my own ranch dressing in case the wings suck again. Last time they were dry and frankly, disrespectful.	Я принес свою собственную заправку на случай, если крылышки снова откажутся. В прошлый раз они были сухими и, откровенно говоря, неуважительными.
+I swear I’m not staring, I just have... a naturally intense gaze. My mom says it’s a blessing.	Клянусь, я не смотрю, у меня просто... естественный пристальный взгляд. Моя мама говорит, что это благословение.
+I was actually invited here. Sort of. By a Discord mod. He knows the guy who DJs on Thursdays.	Меня действительно пригласили сюда. Вроде того. С помощью мода Discord. Он знает парня, который работает диджеем по четвергам.
+Oh—uh—are you... following me? Because that’s fine. I just—y’know—need to rehydrate or something.	О-у-у, ты... следишь за мной? Потому что это нормально. Мне просто… понимаешь… нужно восстановить водный баланс или что-то в этом роде.
+I-I should really go check on my coat... or my blood sugar. Maybe both. Bye!	Мне-мне действительно пора проверить свое пальто... или уровень сахара в крови. Может быть, оба. Пока!
+If you’re gonna stare, you might as well try to keep up. This isn’t a spectator sport, sweetheart.	Если ты собираешься пялиться, то можешь попытаться не отставать. Это не зрелищный вид спорта, дорогая.
+The trick is to dance like the floor owes you money — and it will pay up.	Хитрость в том, чтобы танцевать так, будто пол должен вам деньги — и они окупятся.
+Bodies this fluid don’t lie. But they can confuse, distract, and ruin your life if you’re not careful.	Тела, эта жидкость, не лгут. Но они могут сбить с толку, отвлечь и разрушить вашу жизнь, если вы не будете осторожны.
+You’d be amazed how many people pretend they can dance just to get near me. Points for trying. Not for coordination.	Вы будете удивлены, узнав, сколько людей притворяются, что умеют танцевать, просто чтобы приблизиться ко мне. Баллы за попытку. Не для координации.
+Coby's got the moves, but I’ve got the ripples. Watch long enough and you’ll feel them in your chest.	У Коби есть движения, а у меня есть волнения. Смотрите достаточно долго, и вы почувствуете их в своей груди.
+Unless you’re requesting a song or buying a drink, I suggest letting me keep the rhythm without commentary.	Если вы не просите песню или не покупаете напиток, я предлагаю позволить мне поддерживать ритм без комментариев.
+You’ve had your moment. Let it go before I outshine your whole weekend.	У тебя был свой момент. Оставь это, пока я не затмил твои выходные.
+Nothing beats the sound of hooves clopping on a dance floor. Real girls like me beat high heels any day.	Ничто не сравнится со звуком топота копыт на танцполе. Настоящие девушки вроде меня в любой день откажутся от высоких каблуков.
+This song again? If I hear one more remix of it, I’m filing a noise complaint with God.	Опять эта песня? Если я услышу еще один ремикс на эту песню, я подам Богу жалобу на шум.
+Honestly, I’m just here to outshine my ex’s new girlfriend. So far, it’s going extremely well.	Честно говоря, я здесь только для того, чтобы затмить новую девушку моего бывшего. Пока что дела идут очень хорошо.
+I’ve been through worse nights than this with cheaper drinks.	Я пережил и худшие ночи, чем эта, с более дешевыми напитками.
+That gecko behind the bar? He’ll mix you a heartbreak and garnish it with regret. Highly recommended.	Этот геккон за стойкой? Он смешает с тобой горе и украсит его сожалением. Настоятельно рекомендуется.
+Okay, unless you’ve got a better playlist or a drink in hand, I’m gonna need space to twirl dramatically.	Хорошо, если у вас нет лучшего плейлиста или напитка под рукой, мне понадобится место, чтобы резко покружиться.
+Go on now—there’s a whole club full of people waiting to disappoint you.	Давай, там целый клуб, полный людей, которые ждут, чтобы тебя разочаровать.
+STOP DANCE	СТОП ТАНЕЦ
+Got item	Получен предмет
+"DRIVE IN
+(COMING SOON)"	"ВЕЗДИТЕ
+(СКОРО)"
+"PARK
+(COMING SOON)"	"ПАРК
+(СКОРО)"
+SIMPLE HOUSE	ПРОСТОЙ ДОМ
+SHOPPING MALL	ТОРГОВЫЙ ЦЕНТР
+"THE LIBRARY
+(COMING SOON)"	"БИБЛИОТЕКА
+(СКОРО)"
+"SHARK SHACK JOB
+[50$ FOR 50 ENERGY]"	"РАБОТА В АКУЛАХ хижине
+[50$ FOR 50 ENERGY]"
+"APARTMENTS
+(COMING SOON)"	"КВАРТИРЫ
+(СКОРО)"
+DINGO'S DONUTS	ПОНЧИКИ ДИНГО
+FASHION STORE	МОДНЫЙ МАГАЗИН
+"OBSERVATORY
+(COMING SOON)"	"ОБСЕРВАТОРИЯ
+(СКОРО)"
+"PARENT'S HOUSE
+(COMING SOON)"	"РОДИТЕЛЬСКИЙ ДОМ
+(СКОРО)"
+STRIP CLUB	СТРИП-КЛУБ
+"LUXURY APARTMENTS
+(COMING SOON)"	"РОСКОШНЫЕ КВАРТИРЫ
+(СКОРО)"
+"AMUSEMENT PARK
+[25$ FOR 15 ENERGY]"	"ПАРК РАЗВЛЕЧЕНИЙ
+[25$ FOR 15 ENERGY]"
+CombinedMesh_Con Center	КомбинированныйMesh_Con Центр
+CombinedMesh_CoconutTree_A (1)	КомбинированныйMesh_CoconutTree_A (1)
+CombinedMesh_CoconutTree_A (5)	КомбинированныйMesh_CoconutTree_A (5)
+CombinedMesh_CoconutTree_A (3)	КомбинированныйMesh_CoconutTree_A (3)
+CombinedMesh_CoconutTree_A (11)	КомбинированныйMesh_CoconutTree_A (11)
+CombinedMesh_CoconutTree_A (10)	КомбинированныйMesh_CoconutTree_A (10)
+CombinedMesh_CoconutTree_A (9)	КомбинированныйMesh_CoconutTree_A (9)
+CombinedMesh_CoconutTree_A (2)	КомбинированныйMesh_CoconutTree_A (2)
+job, reward:50	работа, награда: 50
+job, reward:60	работа, награда:60
+job, reward:20	работа, награда:20
+reward:20, explorable	награда: 20, доступно для исследования
+MouseParallaxPanClamped, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	MouseParallaxPanClamped, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+Hey! Head over to the club. Just select it on the map and I'll see you there!	Привет! Отправляйтесь в клуб. Просто выберите его на карте и увидимся там!
+CHECK YOUR PHONE	ПРОВЕРЬТЕ СВОЙ ТЕЛЕФОН
+You can use your smartphone to check contacts, messages, and more. For now, open it and select the Navigation app. By default, press TAB on keyboard or Select on gamepad.	Вы можете использовать свой смартфон для проверки контактов, сообщений и многого другого. А пока откройте его и выберите приложение «Навигация». По умолчанию нажмите TAB на клавиатуре или Select на геймпаде.
+if the vivox connection is cut	если соединение vivox разорвано
+CHOOSE YOUR WORKOUT	ВЫБЕРИТЕ СВОЮ ТРЕНИРОВКУ
+Bench Press	Жим лежа
+Tap to keep your runner inside the erratic target zone on the speed meter. If you drift out, you lose stamina and eventually fly off the treadmill!	Нажмите, чтобы ваш бегун оставался в пределах нестабильной целевой зоны на измерителе скорости. Если вы вылетите из строя, вы потеряете выносливость и в конечном итоге улетите с беговой дорожки!
+Push your strength to the limit. Time your reps perfectly to lift heavier and boost your raw power.	Доведите свои силы до предела. Точно рассчитывайте количество повторений, чтобы поднимать тяжелее и увеличивать свою чистую силу.
+Not enough energy!	Недостаточно энергии!
+Treadmill Score:	Оценка беговой дорожки:
+font info	информация о шрифте
+Extra directory is for custom implementations done by Fimpossible Creations	Дополнительный каталог предназначен для пользовательских реализаций, созданных Fimpossible Creations.
+Optimizers Settings Info	Информация о настройках оптимизаторов
+"This file needs to exist during editor sessions.
+It gives pointer for the optimizers settings file generator."	"Этот файл должен существовать во время работы редактора.
+Он используется генератором настроек оптимизатора."
+Extra directory is for custom implementations of any component, not just MonoBehaviours	Дополнительный каталог предназначен для пользовательских реализаций любого компонента, а не только MonoBehaviours.
+LineBreaking Leading Characters	Главные персонажи, разрывающие линию
+Directory for custom MonoBehaviour scriptable implementations	Каталог для пользовательских реализаций сценариев MonoBehaviour
+LineBreaking Following Characters	Разрыв строк после следующих символов
+Sky/Sky Color	Небо/Цвет неба
+Sky/Horizon Color	Цвет неба/горизонта
+Sky/Ground Color	Цвет неба/земли
+Sky/Horizon Exponent	Экспонента неба/горизонта
+Sun/Light Intensity	Солнце/Интенсивность света
+Moon/Light Intensity	Луна/Интенсивность света
+Overhead Cloud/Color	Облака над головой/Цвет
+Sky/Horizon Thickness	Толщина неба/горизонта
+Sky/Fog Color	Цвет неба/тумана
+Stars/Start Position	Звезды/стартовая позиция
+Stars/End Position	Звезды/конечная позиция
+Stars/Color 0	Звезды/Цвет 0
+Stars/Color 1	Звезды/Цвет 1
+Stars/Color 2	Звезды/Цвет 2
+Stars/Density 0	Звезды/Плотность 0
+Stars/Density 1	Звезды/Плотность 1
+Stars/Density 2	Звезды/Плотность 2
+Stars/Size 0	Звезды/Размер 0
+Stars/Size 1	Звезды/Размер 1
+Stars/Size 2	Звезды/Размер 2
+Stars/Glow 0	Звезды/Свечение 0
+Stars/Glow 1	Звезды/Свечение 1
+Stars/Glow 2	Звезды/Сияние 2
+Stars/Twinkle 0	Звезды/Мерцание 0
+Stars/Twinkle 1	Звезды/Мерцание 1
+Stars/Twinkle 2	Звезды/Мерцание 2
+Sun/Soft Edge	Солнце/Мягкий край
+Sun/Light Color	Солнце/светлый цвет
+Moon/Soft Edge	Луна/Мягкий край
+Moon/Light Color	Луна/Светлый цвет
+Horizon Cloud/Color	Горизонт Облака/Цвет
+Horizon Cloud/Start Position	Облака горизонта/начальная позиция
+Horizon Cloud/End Position	Горизонт Облака/Конечная позиция
+Horizon Cloud/Size	Горизонт Облака/Размер
+Horizon Cloud/Animation Speed	Облако горизонта/Скорость анимации
+Overhead Cloud/Altitude	Облака над головой/высота
+Overhead Cloud/Size	Облако над головой/размер
+Overhead Cloud/Animation Speed	Облако над головой/Скорость анимации
+Overhead Cloud/Flow X	Верхнее облако/поток X
+Overhead Cloud/Flow Z	Облако над головой/поток Z
+Detail Overlay/Color	Наложение деталей/цвет
+Detail Overlay/Rotation Speed	Наложение деталей/скорость вращения
+Global Variables - Carry	Глобальные переменные — перенос
+Shift UI Skin Dark	Темный скин пользовательского интерфейса Shift
+Customization Header	Заголовок настройки
+Options Header	Заголовок параметров
+UIM Header	UIM-заголовок
+Support Header	Заголовок поддержки
+Animation Header	Заголовок анимации
+Core Header	Основной заголовок
+Content Header	Заголовок контента
+Events Header	Заголовок событий
+Toggle Helper	Переключить помощник
+UIM Foldout	Раскладной модуль UIM
+Shift UI Skin Light	Shift UI Свет кожи
+Smiling face with smiling eyes	Улыбающееся лицо с улыбающимися глазами
+Grinning face	Ухмыляющееся лицо
+Face with tears of joy	Лицо со слезами радости
+Default Style Sheet	Таблица стилей по умолчанию
+TMP Settings	Настройки ТМП
+Fonts & Materials/	Шрифты и материалы/
+Sprite Assets/	Спрайтовые активы/
+Color Gradient Presets/	Пресеты цветового градиента/
+Alex: Finding Our Rhythm	Алекс: Находим свой ритм
+Quiet Evening	Тихий вечер
+You both want to make love tonight. A quiet kiss and a shared nod confirm that the feeling is mutual.	Вы оба хотите заняться любовью сегодня вечером. Тихий поцелуй и общий кивок подтверждают, что чувство взаимно.
+"""Are you sure?"" ""Yes."" You take a moment together before going further, with no need to hurry."	"""Вы уверены?"" ""Да."" Вы потратите немного времени вместе, прежде чем идти дальше, без необходимости спешить."
+"As the evening becomes private, you agree to take your time and follow each other's pace. ""Tell me if you want to slow down."""	Поскольку вечер становится приватным, вы соглашаетесь не торопиться и следовать за темпами друг друга. «Скажи мне, если хочешь притормозить».
+"""Breathe with me."" Find a shared pace, letting your breathing settle together."	«Дыши со мной». Найдите общий темп, позволяя дыханию успокоиться.
+"A brief check-in passes between you. ""Still okay?"" ""Yes."" You continue at the pace you chose together."	"Между вами проходит короткая регистрация. — Все еще в порядке? ""Да."" Вы продолжаете двигаться в том темпе, который выбрали вместе."
+"""Take your time."" ""We have all night."""	"""Не торопись."" «У нас есть вся ночь»."
+You share a quiet pause. Hold the moment, then let it move on when you are both ready.	Вы делаете тихую паузу. Удерживайте момент, а затем позвольте ему двигаться дальше, когда вы оба будете готовы.
+"""Stay with me."" ""I'm here."" You give each other your full attention."	"""Останься со мной."" ""Я здесь."" Вы уделяете друг другу все свое внимание."
+"""Together?"" ""Together."" Follow the shared rhythm, meeting the next beat at your own pace."	"""Вместе?"" ""Вместе."" Следуйте общему ритму, встречая следующий ритм в своем собственном темпе."
+Afterward, you settle beside each other and let the room grow quiet again. There is no hurry to get up.	После этого вы садитесь рядом друг с другом и позволяете комнате снова воцариться тишина. Нет никакой спешки вставать.
+"""How are you?"" ""Glad we did this."" You share a small smile and stay close."	"""Как вы?"" «Рад, что мы это сделали». Вы слегка улыбаетесь и остаетесь рядом."
+You stay together a little longer, letting the evening end without rushing back to anything else.	Вы остаетесь вместе еще немного, позволяя вечеру закончиться, не спеша ни к чему другому.
+Default Story	История по умолчанию
+Let's take a moment together.	Давайте воспользуемся моментом вместе.
+We can take our time.	Мы можем не торопиться.
+Stay here together, or try a check when you are ready.	Оставайтесь здесь вместе или попробуйте проверить, когда будете готовы.
+Default Partner	Партнер по умолчанию
+Three-quarter left	Три четверти слева
+High angle	Высокий угол
+Partner close-up	Партнер крупным планом
+Primary close-up	Первичный крупный план
+Studio Floor	Этаж студии
+Neutral Idle	Нейтральный холостой ход
+AMOROUS 2 CHARACTER CREATOR	СОЗДАТЕЛЬ ЛЮБИМЫХ ПЕРСОНАЖЕЙ
+AMOROUS 2 MODEL VIEWER	ЛЮБОВНЫЙ 2 СМОТРИТЕЛЬ МОДЕЛЬ
+Casual Tank • Club Idle	Повседневная майка • Club Idle
+A fun-loving, energetic blue jay who loves music, dancing, and hanging out with friends at the club. Always ready for a good time!	Весёлый и энергичный голубой сойка, который любит музыку, танцы и встречи с друзьями в клубе. Он всегда готов отлично провести время!
+Animation 1	Анимация 1
+Animation 2	Анимация 2
+Animation 3	Анимация 3
+Winter Casual • Gentle Pose	Зимний повседневный стиль • Нежная поза
+A gentle, sweet arctic fox whose soft demeanor and warm smile bring comfort and joy to everyone around him.	Нежный, милый песец, чья мягкая манера поведения и теплая улыбка приносят комфорт и радость всем вокруг.
+Default Outfit - Idle Pose	Стандартный наряд — поза ожидания
+View Bram's character model and animations.	Просмотрите модель персонажа и анимацию Брэма.
+View Skye's character model and animations.	Просмотрите модель и анимацию персонажа Скай.
+Coby's Mom	Мама Коби
+Base Consumable	Базовый расходный материал
+Base Item	Базовый предмет
+A dense, fudgy chocolate square. The sugar provides a solid boost to your stamina, while the rich cocoa acts as a mild aphrodisiac.	Плотный шоколадный квадратик с тягучей начинкой. Сахар хорошо восполняет выносливость, а насыщенное какао действует как лёгкий афродизиак.
+Coffee Maker	Кофеварка
+A high-end machine for your home. It provides a constant stream of hot brew, making long nights of observation significantly easier to manage.	Высококачественная машина для вашего дома. Он обеспечивает постоянный поток горячего напитка, значительно облегчая долгие ночи наблюдения.
+Double Shot Espresso	Двойной шот эспрессо
+Pure, concentrated caffeine without the fluff. It wakes you up instantly, but the intense focus and bitterness dampen any romantic distractions.	Чистый, концентрированный кофеин без примесей. Он мгновенно разбудит вас, но напряженная сосредоточенность и горечь приглушат любые романтические отвлекающие факторы.
+Honey Glazed Donut	Пончик в медовой глазури
+A cheap, sticky pastry. The heavy dose of sugar revitalizes the body, while the indulgent flavor puts the mind in a more... adventurous mood.	Дешевое липкое тесто. Большая доза сахара оживляет тело, а приятный вкус настраивает на более... авантюрное настроение.
+Smooth steamed milk meets fresh espresso. A gentle way to regain some energy without the jittery side effects of stronger brews.	Гладкое паровое молоко сочетается со свежим эспрессо. Мягкий способ восстановить энергию без нервных побочных эффектов, связанных с более крепкими напитками.
+Protein Shake	Протеиновый коктейль
+A chalky but highly effective nutrient blend. Accelerates muscle recovery and efficiency, allowing you to power through your workout routine faster than usual.	Меловая, но очень эффективная питательная смесь. Ускоряет восстановление мышц и повышает их эффективность, позволяя вам выполнять тренировку быстрее, чем обычно.
+Quad Shot Master Energy	Мастер-энергия четырех выстрелов
+Restores a certain amount of hit points	Восстанавливает определенное количество очков жизни.
+Restore Health	Восстановить здоровье
+Base Drink	Базовый напиток
+Athletic Runners	Спортивные бегуны
+"Type: Passive
+
+Effect: Beach Minigame takes 1 less day to complete
+
+Description: High-performance shoes designed for uneven terrain. They provide excellent traction on sand, significantly speeding up your beach training routines."	"Тип: Пассивный
+
+Эффект: на прохождение пляжной мини-игры уходит на 1 день меньше.
+
+Описание: Высокопроизводительная обувь, предназначенная для пересеченной местности. Они обеспечивают отличное сцепление с песком, значительно ускоряя тренировки на пляже."
+Disposable Socks	Одноразовые носки
+"Type: Consumable
+
+Effect: Remaining time on Gym minigame cut in half
+
+Description: Cheap, thin socks meant for a single intense session. They offer zero support but allow you to push through a workout without worrying about ruining good gear."	"Тип: Расходный материал
+
+Эффект: оставшееся время мини-игры в тренажерном зале сокращено вдвое.
+
+Описание: Дешевые тонкие носки, рассчитанные на один интенсивный сеанс. Они не предлагают никакой поддержки, но позволяют вам продолжать тренировку, не беспокоясь о том, что испортите хорошее снаряжение."
+Hand Wraps	Обертывания для рук
+"Type: Consumable
+
+Effect: Remaining time on Gym minigame cut in half
+
+Description: Long cloth strips to stabilize wrists and knuckles. They prevent injury during high-impact training, allowing you to go harder and finish faster."	"Тип: Расходный материал
+
+Эффект: оставшееся время мини-игры в тренажерном зале сокращено вдвое.
+
+Описание: Длинные тканевые полоски для стабилизации запястий и суставов пальцев. Они предотвращают травмы во время интенсивных тренировок, позволяя вам работать тяжелее и быстрее финишировать."
+Under Armor Gloves	Перчатки под доспехами
+"Type: Passive
+
+Effect: Gym Minigame takes 1 less day to complete
+
+Description: Premium tactical fitness gloves with advanced grip technology. They reduce hand fatigue and slipping, making every future workout session more efficient."	"Тип: Пассивный
+
+Эффект: на прохождение мини-игры в тренажерном зале уходит на 1 день меньше.
+
+Описание: Тактические перчатки для фитнеса премиум-класса с усовершенствованной технологией захвата. Они уменьшают усталость рук и скольжение, делая каждую будущую тренировку более эффективной."
+Base Food	Базовая еда
+Mysterious Drink	Таинственный напиток
+Who know what this drink is made off...	Кто знает, из чего сделан этот напиток...
+5-Hour Energy	5-часовая энергия
+A concentrated shot of caffeine and B-vitamins. Provides a quick, jitter-free alertness boost to get you through the next few hours.	Концентрированная порция кофеина и витаминов группы B. Обеспечивает быстрое повышение бдительности без дрожания, которое поможет вам прожить следующие несколько часов.
+"Stats: Commutes consume 1 less energy
+
+Description: A lightweight road bike. It cuts down travel time and physical exertion compared to walking, saving a bit of your stamina for important tasks."	"Статистика: поездки на работу потребляют на 1 энергию меньше.
+
+Описание: Легкий шоссейный велосипед. Это сокращает время в пути и физические нагрузки по сравнению с ходьбой, сохраняя немного вашей выносливости для важных задач."
+"Stats: Commutes consume 2 less energy
+
+Description: A reliable sedan with decent climate control. It isolates you from the noise and weather of the city, leaving you with significantly more energy upon arrival."	"Статистика: поездки на работу потребляют на 2 энергии меньше.
+
+Описание: Надежный седан с достойным климат-контролем. Он изолирует вас от шума и непогоды города, оставляя вам значительно больше энергии по прибытии."
+Comfort Grip	Комфортная ручка
+"Stats: Passive (Shooting Minigame takes 1 less day to complete)
+
+Description: An ergonomic, rubberized texture for your firearm. It stabilizes your aim and reduces hand fatigue, making every training session more efficient."	"Статистика: пассивная (для завершения мини-игры со стрельбой требуется на 1 день меньше)
+
+Описание: Эргономичная прорезиненная текстура для вашего огнестрельного оружия. Он стабилизирует вашу цель и снижает усталость рук, делая каждую тренировку более эффективной."
+Extended Magazine	Расширенный журнал
+"Stats: Shooting Minigame takes 1 less day to complete
+
+Description: A set of high-capacity mags for your next range session. You spend less time reloading and more time firing, significantly speeding up your training for the day."	"Статистика: на прохождение мини-игры «Стрельба» уходит на 1 день меньше.
+
+Описание: Набор магазинов большой емкости для следующей стрельбы. Вы тратите меньше времени на перезарядку и больше времени на стрельбу, что значительно ускоряет дневную тренировку."
+"Stats: Passive (Reduces Lust meter buildup 25%)
+
+Description: A premium, hyper-realistic stress relief device. Keeping this at home allows you to manage your urges privately, preventing libido from distracting you during the day."	"Статистика: пассивная (уменьшает накопление счетчика похоти на 25%).
+
+Описание: Гиперреалистичное устройство премиум-класса для снятия стресса. Хранение этого дома позволит вам контролировать свои побуждения в частном порядке, не позволяя либидо отвлекать вас в течение дня."
+Luxury Car	Роскошный автомобиль
+"Stats: Commutes consume no energy
+
+Description: The pinnacle of automotive engineering with massage seats and soundproofing. The drive is so smooth it feels effortless; you arrive at your destination as fresh as when you left."	"Статистика: поездки на работу не потребляют энергию.
+
+Описание: Вершина автомобильной инженерии с массажными сиденьями и шумоизоляцией. Движение настолько плавное, что кажется легким; вы прибудете в пункт назначения таким же свежим, как и в момент отъезда."
+Prescription Lenses	Рецептурные линзы
+"Stats: Passive (Studying Minigame takes 1 less day to complete)
+
+Description: High-quality corrective eyewear with blue-light filtering. Drastically reduces eye strain, allowing you to absorb information much faster without fatigue."	"Статистика: Пассивная (для завершения мини-игры требуется на 1 день меньше)
+
+Описание: Высококачественные корректирующие очки с фильтрацией синего света. Значительно снижает нагрузку на глаза, позволяя усваивать информацию гораздо быстрее, не уставая."
+narrative_data_coby_intro_arc_schema_fixed (1)-global-variables	повествование_data_coby_intro_arc_schema_fixed (1)-глобальные-переменные
+Get Settled	Устроиться
+Arrive in Sundrift City, meet Coby in person, and get to his parents' house.	Прибудьте в Сандрифт-Сити, лично познакомьтесь с Коби и доберитесь до дома его родителей.
+Meet Coby	Знакомьтесь, Коби
+Meet and talk to coby!	Встретьтесь и поговорите с Коби!
+Go to Coby's house	Идите в дом Коби
+Go to Amorous Tonight	Отправиться в Amorous сегодня вечером
+Use the overworld to travel to Amorous tonight and meet the local cast.	Используйте внешний мир, чтобы отправиться сегодня вечером в Amorous и встретиться с местными актерами.
+Use the overworld to travel to Amorous tonight	Используйте внешний мир, чтобы отправиться в Amorous сегодня вечером.
+Meet the local cast.	Познакомьтесь с местным актерским составом.
+date phase 1	дата, этап 1
+date phase 2	дата, этап 2
+date phase 3	дата, этап 3
+date phase 4	дата, этап 4
+date phase 5	дата, этап 5
+Thirsty employee!	Жаждущий сотрудник!
+Help the bored employee have some fun tonight!	Помогите скучающему сотруднику развлечься сегодня вечером!
+Get a drink for the employee	Принесите напиток для сотрудника
+Find a drink around the club	Найдите напиток в клубе
+Find a drink	Найти напиток
+Find a drink somewhere in the club	Найдите напиток где-нибудь в клубе
+Give the drink to the employee	Дайте напиток сотруднику
+Update Audio Volume parameters	Обновить параметры громкости звука
+Update Volume	Обновить том
+Disable Camera Input Action when UI Mode	Отключить действие ввода камеры в режиме пользовательского интерфейса
+Release cursor when on the main menu	Отпустите курсор в главном меню.
+Set Volume	Установить громкость
+Adjust volume if overworld is open or closed	Отрегулируйте громкость, если внешний мир открыт или закрыт
+NinjutsuGames.StateMachine.Editor.BlackboardView, NinjutsuGames.StateMachine.Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	NinjutsuGames.StateMachine.Editor.BlackboardView, NinjutsuGames.StateMachine.Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+On Start	При запуске
+Unload Overworld Scene	Выгрузить сцену внешнего мира
+Camera Rotation Update Method	Метод обновления поворота камеры
+Equip Melee Weapon	Вооружиться оружием ближнего боя
+Airborne Time Counting	Подсчет времени в воздухе
+Lading Behaviour	Поведение при погрузке
+Initialize Char Appearance	Инициализировать внешний вид символа
+Pause Game	Пауза в игре
+Play Swimming Animation	Играть в анимацию по плаванию
+Draw player name on this character if its not controlled by the player	Нарисуйте имя игрока на этом персонаже, если он не контролируется игроком.
+SM for post processiing in general scene	SM для постобработки общей сцены
+Hover Enter	Наведите курсор на Enter
+Hover Exit	Наведите курсор на выход
+On Click Destination	При нажатии пункта назначения
+Show Toast	Показать тост
+You don't have enough Energy to travel to this place!	У вас недостаточно Энергии, чтобы отправиться в это место!
+This place is locked. Come at it another time!	Это место заперто. Давай в другой раз!
+You don't have enough Energy to work on this place!	У вас недостаточно Энергии, чтобы работать на этом месте!
+You got paid: $	Вам заплатили: $
+Highlight Object	Выделить объект
+Stop Highlight	Остановить выделение
+Destination not available!	Пункт назначения недоступен!
+Play UI sound	Воспроизвести звук пользовательского интерфейса
+Try Explore	Попробуйте изучить
+You are already in this place!	Вы уже находитесь в этом месте!
+Try Work	Попробуйте поработать
+Radial Menu	Радиальное меню
+GO TO	ПЕРЕЙТИ К
+WORK	РАБОТА
+Pass Day	День пропуска
+Go home and sleep	Иди домой и спи
+Update Daytime	Обновить дневное время
+Init scene daytime	Начальная сцена в дневное время
+On Pass Day Signal	Сигнал дня прохода
+Sleep Signal	Сигнал сна
+passing day	уходящий день
+Is Daytime?	Дневное время?
+DK Frozen Memory SDF	DK замороженная память SDF
+DK Frozen Memory	ДК Замороженная память
+SERIO___ SDF	СЕРИО___ СДФ
+FLOD_Audio Source Reference	FLOD_Справочник источника аудио
+FLOD_Light Reference	Справочник по FLOD_Light
+FLOD_Mono Behaviour Reference	Справочник по поведению FLOD_Mono
+FLOD_Nav Mesh Agent Reference	Справочник по агенту Mesh FLOD_Nav
+FLOD_Particle System Reference	Справочник по системе частиц FLOD_Particle
+FLOD_Renderer Reference	Справочник по FLOD_Renderer
+FLOD_Terrain Reference	FLOD_Справочник по местности
+FLOD_Rigidbody Reference	Справочник по FLOD_Rigidbody
+FLOD_UnityLODGroup Reference	Ссылка на группу FLOD_UnityLODGroup
+Optimizers Setup	Настройка оптимизаторов
+Unknown Location	Неизвестное местоположение
+0h 0m	0ч 0м
+Level 1	Уровень 1
+Asset References	Ссылки на активы
+Global Variables	Глобальные переменные
+Metal Armor	Металлическая броня
+A full body armor that gives protection from any angle	Полный бронежилет, обеспечивающий защиту под любым углом.
+Small bag of coin	Маленький мешочек с монетами
+A small bag that contains between 50 and 100 coins	Небольшой мешочек, вмещающий от 50 до 100 монет.
+Metal Helmet	Металлический шлем
+A common metal helm that partially protects from slashes and blunt attacks	Обычный металлический шлем, частично защищающий от порезов и тупых атак.
+Blau Nettle	Блау Крапива
+This herb grows near lakes and can be easily spotted at night due to its blue iridescence	Эта трава растет вблизи озер, и ее легко заметить ночью благодаря ее синему переливчатому цвету.
+Vermillion Thistle	Вермиллион Чертополох
+Red thistles are believed to grow near battlefields and get the taint from the blood on the soil	Считается, что красный чертополох растет возле полей сражений и приобретает запах крови на земле.
+Metal Ingot	Металлический слиток
+A resource used to create metallic equipment, such as Swords and Shields	Ресурс, используемый для создания металлического снаряжения, такого как мечи и щиты.
+Alcohol used for preparing a wide variety of alchemy decoctions	Спирт, используемый для приготовления самых разнообразных алхимических отваров.
+Health Potion	Зелье здоровья
+Mana Potion	Зелье маны
+Restores a certain amount of mana	Восстанавливает определенное количество маны.
+Restore Mana	Восстановить ману
+Rune of Attack	Руна атаки
+An ancient rune with the Attack glyph carved on one side	Древняя руна с глифом Атаки, вырезанным на одной стороне.
+Rune of Defense	Руна защиты
+An ancient rune with the Protection glyph carved on one side	Древняя руна с вырезанным на одной стороне символом Защиты.
+Metal Shield	Металлический Щит
+A worn out shield made of metal	Изношенный щит из металла
+Wooden Shield	Деревянный Щит
+A shield made of wood	Щит из дерева
+Metal Sword	Металлический Меч
+A large sword made of metal	Большой меч из металла
+Wooden Sword	Деревянный меч
+An old sword made of wood	Старый меч из дерева
+Basic Attack	Базовая атака
+Learn to deal damage to enemies!	Научитесь наносить урон врагам!
+New Attack: Basic Attack	Новая атака: базовая атака.
+Bonus Damage	Бонусный урон
+Discover weak points in your enemies!	Найдите слабые места у своих врагов!
+5-15 Bonus Damage	5-15 бонусного урона
+Combat Training	Боевая подготовка
+Gives you a bonus to Strength for each Tier.	Дает вам бонус к силе за каждый уровень.
++ 3 Strength	+3 Силы
++ 5 Strength	+ 5 Силы
++10 Strength	+10 Сила
+Find more ingots with each tier!	Найдите больше слитков на каждом уровне!
++1-3 Ingots	+1-3 слитка
++3-6 Ingots	+3-6 слитков
++5-10 Ingots	+5-10 слитков
+Find more herbs with each tier!	Находите больше трав на каждом уровне!
++1-3 Herbs	+1-3 Травы
++3-6 Herbs	+3-6 Трав
++5-10 Herbs	+5-10 трав
+Poison no longer affects you!	Яд больше не действует на вас!
+Complete poison immunity	Полный иммунитет к ядам
+You can now passively heal!	Теперь здоровье восстанавливается постепенно!
++1 HP/3s	+1 HP/3 секунды
++1 HP/s	+1 ОЗ/с
+One man's trash...	Мусор одного человека...
+You've learned what's trash and what's not. Better loot with every tier.	Теперь ты отличаешь мусор от ценной добычи. Каждый уровень улучшает добычу.
+Loot Table+	Таблица добычи+
+Loot Table++	Таблица добычи++
+Loot Table+++	Таблица добычи+++
+Health 1	Здоровье 1
+Base Health	Базовое здоровье
+Level 2	Уровень 2
+Perk Points	Очки перков
+Status Effect Name	Название эффекта статуса
+Executed right after this Status Effect is applied	Выполняется сразу после применения этого эффекта статуса.
+Executed right after this Status Effect finishes	Выполняется сразу после завершения эффекта статуса.
+Executed over and over again while this Status Effect lasts	Выполняется снова и снова, пока длится этот статусный эффект.
+Despite their size, they are easily startled and won't attack unless provoked	Несмотря на свой размер, их легко напугать, и они не будут атаковать, если их не спровоцировать.
+Their skull is made of a thick bone layer, which makes frontal attacks inefficient. It's better to attack it from behind, where they have a 5% damage penalty.	Их череп состоит из толстого костного слоя, что делает лобовые атаки неэффективными. Лучше атаковать его сзади, там штраф к урону составляет 5%.
+Despite their high resistance to physical attacks, boars are susceptible to fire magic and receive a 10% penalty.	Несмотря на свою высокую устойчивость к физическим атакам, кабаны восприимчивы к магии огня и получают штраф 10%.
+Level 3	Уровень 3
+Boars are primarily daylight hunters and their eyes don't adapt well at night. Hunting them during night time will increase 20% the chances of critical attacks.	Кабаны в основном охотятся при дневном свете, и их глаза плохо адаптируются к ночной охоте. Охота на них в ночное время увеличит на 20% вероятность критической атаки.
+Found in large groups and in dark places. They don't usually oppose a theat unless you're surrounded by them.	Встречаются большими группами и в темных местах. Обычно они не выступают против театра, если вы не окружены ими.
+Their lack of intellect makes them predictable. You get +10% attack power using traps.	Отсутствие интеллекта делает их предсказуемыми. Вы получаете +10% к силе атаки, используя ловушки.
+Their high sense of smell allows them to easily find food. However, wearing rotten fruits will demoralize them, and receive a 15% defense penalty	Их развитое обоняние позволяет им легко находить пищу. Однако ношение гнилых фруктов деморализует их и приведет к штрафу на защиту 15%.
+Their natural habitat are closed spaces with high humidity. however, if the temperature falls below a certain threshold, they will start attacking each other. Rats will get Confused when attacked with Ice spells.	Их естественной средой обитания являются закрытые помещения с повышенной влажностью. однако, если температура упадет ниже определенного порога, они начнут атаковать друг друга. Крысы приходят в замешательство, когда на них нападают ледяными заклинаниями.
+Quest Escort	Квест Эскорт
+Bring me back home	Верни меня домой
+Escort the other character to the green zone, so he can return home safe and sound	Сопроводите другого персонажа в зеленую зону, чтобы он мог вернуться домой целым и невредимым.
+Bring him back	Верни его обратно
+Quest Investigation	Квест-расследование
+The crime at the Harbor	Преступление в гавани
+Investigate the crime scene	Исследуйте место преступления
+Check the footprints	Проверьте следы
+Examine the weapon	Осмотрите оружие
+Talk to the witness	Поговорите со свидетелем
+Report to your partner	Сообщите своему партнеру
+Someone was murdered near the Harbor. I need to investigate this further!	Кто-то был убит возле гавани. Мне нужно расследовать это дальше!
+Quest Kill 5 Boars	Квест: Убить 5 кабанов
+Kill 5 boars	Убейте 5 кабанов
+Kill 5 boars and collect their hide	Убейте 5 кабанов и заберите их шкуру.
+Quest Pick Choice	Выбор квеста
+Choose one option	Выберите один вариант
+Make your choice	Сделайте свой выбор
+This Quest is completed when you choose a path, and the other one is blocked	Этот квест завершается, когда вы выбираете путь, а другой блокируется.
+The LEFT path	ЛЕВЫЙ путь
+The RIGHT path	ПРАВИЛЬНЫЙ путь
+Quest Sequence	Последовательность квестов
+A sequence of Tasks	Последовательность задач
+A Quest where you need to complete 3 things in order	Квест, в котором вам нужно выполнить 3 вещи по порядку.
+The first Task	Первое задание
+The second Task	Вторая задача
+The third and last Task	Третье и последнее задание
+Quest Simple	Квест Простой
+A very simple Quest	Очень простой квест
+This is a very simple quest with just a single Task	Это очень простой квест, состоящий всего из одной задачи.
+The Task	Задача
+Complete this Task to complete the Quest	Выполните это задание, чтобы завершить квест.
+Amount of vitality points	Количество очков живучести
+Maximum Hit Points	Максимальные очки жизни
+(100 + table.value[source.stat[level]]) * source.base[max_hp]	(100 + table.value[source.stat[level]]) * source.base[max_hp]
+Applies damage over time	Наносит урон с течением времени
+A Novice of Marksman gets fatigued while shooting.	Новичок в стрельбе устает во время стрельбы.
+How people feel about you affects how much information they will give you.	То, как люди относятся к вам, влияет на то, сколько информации они вам дадут.
+Alteration magic has spells that unlock doors and treasure chests.	В магии изменений есть заклинания, открывающие двери и сундуки с сокровищами.
+Left Button	Левая кнопка
+Right Button	Правая кнопка
+Middle Button	Средняя кнопка
+D-Pad X	D-Pad X
+D-Pad Y	D-Pad Y
+D-Pad Up	D-Pad вверх
+D-Pad Down	D-Pad вниз
+D-Pad Left	D-Pad слева
+D-Pad Right	D-Pad вправо
+Touchpad Button	Кнопка сенсорной панели
+Touchpad Press	Нажмите на сенсорную панель
+Global Variables - HandIK	Глобальные переменные — HandIK
+Postica.BindingSystem.Converters.StringToColorConverter, Postica.BindingSystem.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	Postica.BindingSystem.Converters.StringToColorConverter, Postica.BindingSystem.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+Postica.BindingSystem.PropagateBoolModifier, Postica.BindingSystem.Samples, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	Postica.BindingSystem.PropagateBoolModifier, Postica.BindingSystem.Samples, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+Postica.BindingSystem.PropagateModifier, Postica.BindingSystem.Samples, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	Postica.BindingSystem.PropagateModifier, Postica.BindingSystem.Samples, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.UI.Slider, UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.UI.Slider, UnityEngine.UI, версия=1.0.0.0, культура=нейтральная, PublicKeyToken=null
+FSR3 Upscaler Assets	Ресурсы масштабирования FSR3
+Match Breathing	Матчевое дыхание
+Find Our Rhythm	Найдите наш ритм
+Take Your Time	Не торопись
+Builtin Skins/LightSkin/Images/Remove.png	Встроенные скины/LightSkin/Images/Remove.png
+Show controls	Показать элементы управления
+SETTING THE SCENE	ПОСТАНОВКА СЦЕНЫ
+About Intimacy Studio	О Студии Интим
+Settings and session commands	Настройки и команды сеанса
+Environment, motion, camera, playback and moments	Окружающая среда, движение, камера, воспроизведение и моменты
+Choose for	Выберите для
+Exit Session	Выйти из сеанса
+Choose primary character	Выберите основного персонажа
+Choose environment	Выберите среду
+Choose pose or animation	Выберите позу или анимацию
+Camera presets and free camera	Предварительные настройки камеры и бесплатная камера
+Adjust animation speed	Настройка скорости анимации
+Dialogue moments and activities	Диалоговые моменты и действия
+Close panel	Закрыть панель
+Cancel selection	Отменить выбор
+Character library status	Статус библиотеки персонажей
+Refresh character library	Обновить библиотеку персонажей
+Use character	Использовать персонажа
+Apply the chosen character	Применить выбранного персонажа
+Show Progress	Показать прогресс
+INTIMACY STUDIO	Интимная студия
+PREVIEW & WORK IN PROGRESS	ПРОСМОТР И РАБОТА В ПРОГРЕССЕ
+Welcome to the Intimacy Studio! This is an interactive sandbox stage designed to let you explore characters, animations, camera angles, and narrative moments in real-time.	Добро пожаловать в Студию Интима! Это интерактивная сцена-песочница, позволяющая вам исследовать персонажей, анимацию, ракурсы камеры и моменты повествования в режиме реального времени.
+Key Features:	Ключевые особенности:
+• Posing & Animation: Test and preview character poses, loops, and gestures.	• Позирование и анимация: тестируйте и предварительно просматривайте позы, циклы и жесты персонажей.
+• Dynamic Camera: Switch camera presets or use cinematic view.	• Динамическая камера: переключение предустановок камеры или использование кинематографического вида.
+• Moments & Activities: Trigger narrative story moments and interactive skill checks.	• Моменты и занятия: запускайте сюжетные моменты и интерактивные проверки навыков.
+• Character Pairing: Swap primary and partner characters seamlessly.	• Сопряжение персонажей: легко меняйте местами основных и партнерских персонажей.
+Notice: This feature is currently under active development. More poses, mechanics, and interactions will continue to be added and refined!	Примечание. Эта функция в настоящее время находится в активной разработке. Новые позы, механики и взаимодействия будут добавляться и дорабатываться!
+Got It	Понятно
+Choose moment	Выберите момент
+Changing environment resets pose, playback and framing. Earned progress is kept.	Изменение среды сбрасывает позу, воспроизведение и кадрирование. Заработанный прогресс сохраняется.
+Pose / animation	Поза/анимация
+Each angle keeps its own FOV.	Каждый угол имеет свой собственный угол обзора.
+Select an angle to preview its lens. Adjusting another angle leaves the current camera unchanged.	Выберите угол, чтобы просмотреть его линзу. Изменение другого угла оставляет текущую камеру без изменений.
+Camera help	Помощь с камерой
+Right drag to orbit. Middle drag to pan. Scroll to zoom. Hold right + WASD / Q/E to move.	Зажмите правую кнопку и вращайте модель. Средняя кнопка — панорамирование. Колесо — масштаб. Правая кнопка + WASD/QE — перемещение.
+Animation speed	Скорость анимации
+Reset to 1x	Сбросить до 1x
+Back to Studio	Вернуться в студию
+settings	настройки
+Complete Session	Завершить сеанс
+exit	Выход
+Moments and activities	Моменты и действия
+Settings and exit	Настройки и выход
+Dialogue moments	Моменты диалога
+Play Moment	Воспроизвести момент
+Studio mode	Режим студии
+Play a Check	Сыграть в чек
+Start Check	Начать проверку
+Cancel Check	Отменить проверку
+Resume check	Возобновить проверку
+Show studio controls and resume the skill check	Показать элементы управления студии и возобновить проверку навыков
+Ready when you are. We can set the pace together.	Готов, когда вы будете. Мы можем задать темп вместе.
+I'm glad you stayed. It's easier to be myself when we aren't rushing anywhere.	Я рад, что ты остался. Легче быть собой, когда мы никуда не спешим.
+Then we can take our time. Tell me what feels right for you.	Тогда мы сможем не торопиться. Скажи мне, что тебе подходит.
+How about we find our own rhythm? Or we could just talk. I'd like either, as long as it's with you.	Как насчет того, чтобы найти свой собственный ритм? Или мы могли бы просто поговорить. Я бы хотел и то и другое, лишь бы оно было с тобой.
+Let's find that rhythm together.	Давайте найдём этот ритм вместе.
+Follow the timing cue once. No pressure; I'm right here with you.	Следуйте временной подсказке один раз. Никакого давления; Я здесь с тобой.
+There it is. See? We don't have to think about every little step.	Вот оно. Видеть? Нам не нужно думать о каждом маленьком шаге.
+Hey, you're all right. A missed cue doesn't spoil this. Let's slow down and find each other again.	Эй, с тобой все в порядке. Пропущенная реплика этого не портит. Давай замедлимся и снова найдём друг друга.
+I got in my own head for a second. Thanks for not making it a big deal.	Я на секунду задумался. Спасибо, что не придавали этому большого значения.
+You don't have to impress me. Being here with me is enough.	Тебе не обязательно производить на меня впечатление. Быть здесь со мной достаточно.
+I'd rather stay here and talk for a while.	Я лучше останусь здесь и поговорю немного.
+I like that. Sometimes I try so hard to keep a moment going that I forget we're allowed to just enjoy it.	Мне нравится, что. Иногда я так стараюсь сохранить мгновение, что забываю, что нам разрешено просто наслаждаться им.
+You don't have to keep me entertained. I came here for you.	Тебе не обязательно меня развлекать. Я пришел сюда ради тебя.
+That's a dangerous thing to say. I might actually believe you.	Это опасно говорить. Возможно, я действительно поверю тебе.
+Let's enjoy the quiet together.	Давайте наслаждаться тишиной вместе.
+Deal. No performance, no perfect lines. Just us, for a little while.	Иметь дело. Никакой производительности, никаких идеальных линий. Только мы, ненадолго.
+This is better. We can check in, change our minds, and still have a good time together.	Это лучше. Мы можем зарегистрироваться, передумать и при этом хорошо провести время вместе.
+I'm comfortable here. And I like knowing that we can tell each other when to slow down.	Мне здесь комфортно. И мне нравится знать, что мы можем сказать друг другу, когда нужно притормозить.
+Want to try one more timing cue? A different one this time. Or we can leave the challenges for another day.	Хотите попробовать еще один сигнал синхронизации? На этот раз другой. Или мы можем оставить проблемы на другой день.
+One more. Let's follow it together.	Еще один. Давайте проследим за ним вместе.
+Watch the moving marker and match the highlighted window. After that, we can relax.	Следите за движущимся маркером и сопоставьте выделенное окно. После этого мы можем расслабиться.
+Nicely done. I like the way you listen, then make the moment your own.	Отлично. Мне нравится, как ты слушаешь, а потом привносишь в момент что-то своё.
+Having you beside me makes it easier.	Когда ты рядом со мной, мне становится легче.
+Let's let that one go. We aren't keeping score, and we don't need a perfect finish.	Давайте оставим это. Мы не ведем счет, и нам не нужен идеальный результат.
+Then I'd like a slower finish. With you.	Тогда мне хотелось бы более медленный финал. С тобой.
+That's something we can both get right. Come back to the moment with me.	Это то, что мы оба можем сделать правильно. Вернись в этот момент со мной.
+I'd rather keep this easy. No more challenges today.	Я бы предпочел, чтобы это было проще. Сегодня больше никаких проблем.
+Easy it is. Thanks for telling me what you want instead of just going along with me.	Это легко. Спасибо, что рассказал мне, чего ты хочешь, вместо того, чтобы просто согласиться со мной.
+I'm glad we made time for this. The little pauses, the honest answers... that's what I'll remember.	Я рад, что мы нашли для этого время. Маленькие паузы, честные ответы... вот что я запомню.
+Me too. We don't have to make every moment look the same.	Я тоже. Нам не обязательно делать каждый момент одинаковым.
+Next time we'll find a different rhythm. For now, this one feels like ours.	В следующий раз мы найдём другой ритм. На данный момент этот кажется нашим.
+Let us try this setup with the default partner.	Давайте попробуем эту настройку с партнером по умолчанию.
+How would you like to continue?	Как бы вы хотели продолжить?
+Keep the ambient motion.	Сохраняйте окружающее движение.
+Try a short timing interlude.	Попробуй короткую паузу на синхронизацию.
+Message text	Текст сообщения
+UnityEngine.Rendering.UI.DebugUIHandlerButton, Unity.RenderPipelines.Core.Runtime	UnityEngine.Rendering.UI.DebugUIHandlerButton, Unity.RenderPipelines.Core.Runtime
+UnityEngine.Rendering.DebugUI+Value, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+Value, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+BoolField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+BoolField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+IntField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+IntField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+UIntField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+UIntField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+FloatField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+FloatField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+EnumField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+EnumField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+Button, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+Button, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+Foldout, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+Foldout, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+ColorField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+ColorField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+Vector2Field, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+Vector2Field, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+Vector3Field, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+Vector3Field, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+Vector4Field, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+Vector4Field, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+VBox, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+VBox, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+HBox, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+HBox, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+Container, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+Container, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+BitField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+BitField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+HistoryBoolField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+HistoryBoolField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+HistoryEnumField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+HistoryEnumField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+Table, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+Table, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+Table+Row, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+Table+Row, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+MessageBox, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+MessageBox, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+ProgressBarValue, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+ProgressBarValue, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+ValueTuple, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+ValueTuple, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+ObjectField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+ObjectField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+ObjectListField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+ObjectListField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+ObjectPopupField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+ObjectPopupField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+RuntimeDebugShadersMessageBox, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+RuntimeDebugShadersMessageBox, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.Rendering.DebugUI+RenderingLayerField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.Rendering.DebugUI+RenderingLayerField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+New Text	Новый текст
+Select All	Выбрать все
+All Files (.*)	Все файлы (.*)
+lorem ipsm etcetera lorem ipsm etcetera lorem ipsm etcetera lorem ipsm etcetera lorem ipsm etcetera	lorem ipsm и т. д. lorem ipsm и т. д. lorem ipsm и т. д. lorem ipsm и т. д. lorem ipsm и т. д.
+Actor Name	Имя актера
+UnityEngine.Rendering.UI.DebugUIHandlerIntField, Unity.RenderPipelines.Core.Runtime	UnityEngine.Rendering.UI.DebugUIHandlerIntField, Unity.RenderPipelines.Core.Runtime
+UnityEngine.Rendering.UI.DebugUIHandlerUIntField, Unity.RenderPipelines.Core.Runtime	UnityEngine.Rendering.UI.DebugUIHandlerUIntField, Unity.RenderPipelines.Core.Runtime
+...and 1 other	... и еще 1
+UnityEngine.Rendering.UI.DebugUIHandlerPanel, Unity.RenderPipelines.Core.Runtime	UnityEngine.Rendering.UI.DebugUIHandlerPanel, Unity.RenderPipelines.Core.Runtime
+UnityEngine.Rendering.UI.DebugUIHandlerObjectPopupField, Unity.RenderPipelines.Core.Runtime	UnityEngine.Rendering.UI.DebugUIHandlerObjectPopupField, Unity.RenderPipelines.Core.Runtime
+New Folder	Новая папка
+Nulla vitae elit libero, a pharetra augue.	Nulla vitae elit libero, a pharetra augue.
+Name of Item	Название предмета
+These file(s) already exist. Do you want to replace them?	Эти файлы уже существуют. Заменить их?
+GameCreator.Runtime.Common.ConsoleUI, GameCreator.Runtime.Core	GameCreator.Runtime.Common.ConsoleUI, GameCreator.Runtime.Core
+Show hidden files	Показать скрытые файлы
+Access to this directory is restricted, please select another destination.	Доступ к этому каталогу ограничен, выберите другое место назначения.
+Are you sure you want to delete these file(s)? This operation cannot be undone.	Вы уверены, что хотите удалить эти файлы? Это действие нельзя отменить.
+Panel Title	Название панели
+Enter Command...	Введите команду...
+Deselect All	Отменить выбор всех
+Next Category	Следующая категория
+Previous Category	Предыдущая категория
+Zoom In	Увеличить масштаб
+Zoom Out	Уменьшить масштаб
+2D Vector	2D вектор
+FreeCam Up	Свободная камера вверх
+FreeCam Down	Свободная камера вниз
+New action	Новое действие
+Rajdhani-Bold SDF	Радждани-Болд СДФ
+Rajdhani-Medium SDF	Радждани-Средний SDF
+Rajdhani Medium	Радждани Средний
+Rajdhani-Regular Bitmap	Радждани-обычное растровое изображение
+Rajdhani-Regular SDF	Радждани - Обычные SDF
+Rajdhani-SemiBold SDF	Радждани-Полужирный SDF
+Rajdhani SemiBold	Радждани Полужирный
+Shift UI Manager	Сменный менеджер пользовательского интерфейса
+LiberationSans SDF - Fallback	LiberationSans SDF — запасной вариант
+Liberation Sans	Освобождение Санс
+LiberationSans SDF	ЛиберейшнСанс СДС
+CalendarEvent 1	КалендарьСобытие 1
+Some event	Какое-то событие
+something will happen this day...	сегодня что-то произойдет...
+example of a date event	пример события свидания
+Eyes Human	Глаза Человека
+Human Eyebrows	Человеческие брови
+Human Eyelashes	Человеческие Ресницы
+Lower Body	Нижняя часть тела
+Upper Body	Верхняя часть тела
+Amorous Modular Character — Legacy V1	Влюбчивый модульный персонаж — Legacy V1
+Legacy Character Shader Graphs	Устаревшие графы шейдеров персонажей
+Face Assets/Lower_Jaw_Beard|0	Ресурсы лица/Lower_Jaw_Beard|0
+Neck Assets/Cobra_Frill|0	Шея Assets/Cobra_Frill|0
+Neck Assets/Lion_Mane|0	Шея Assets/Lion_Mane|0
+Neck Assets/Llama_Mane|0	Шея Assets/Llama_Mane|0
+Neck Assets/Mohawk_Back|0	Шея Assets/Mohawk_Back|0
+Neck Assets/Neck_Fluff|0	Ресурсы шеи/Neck_Fluff|0
+Neck Assets/Protogen_Mane|0	Шея Assets/Protogen_Mane|0
+Face Assets/Cheeks|0	Лицо/Щеки|0
+Face Assets/Chin_Frills|0	Ресурсы лица/Chin_Frills|0
+Face Assets/Chin_Hawk|0	Ресурсы лица/Chin_Hawk|0
+Face Assets/Eastern_Dragon_Whiskers|0	Face Assets/Восточный_Дракон_Усы|0
+Face Assets/Goatee|0	Ресурсы лица/бородка|0
+Face Assets/Mustache|0	Ресурсы лица/Усы|0
+Face Assets/Upper_Jaw_Beard|0	Ресурсы лица/Upper_Jaw_Beard|0
+Face Assets/Whiskers|0	Ресурсы лица/Усы|0
+Face Assets/Canine_Nose|0	Ресурсы лица/Canine_Nose|0
+Standard Eyebrows	Стандартные брови
+Standard Eyelashes	Стандартные ресницы
+Human Eyes	Человеческие глаза
+Standard Eyes	Стандартные глаза
+Face Assets/Lower_Jaw_Beard	Ресурсы лица/Lower_Jaw_Beard
+Neck Assets/Cobra_Frill	Шея Assets/Cobra_Frill
+Neck Assets/Lion_Mane	Шея Активы/Lion_Mane
+Neck Assets/Llama_Mane	Шея Активы/Llama_Mane
+Neck Assets/Mohawk_Back	Шея Assets/Mohawk_Back
+Neck Assets/Neck_Fluff	Ресурсы шеи/Neck_Fluff
+Neck Assets/Protogen_Mane	Шея Assets/Protogen_Mane
+Face Assets/Cheeks	Лицо/Щеки
+Face Assets/Chin_Frills	Ресурсы для лица/Подбородок_Оборки
+Face Assets/Chin_Hawk	Ресурсы лица/Chin_Hawk
+Face Assets/Eastern_Dragon_Whiskers	Ресурсы лица/Восточный_Дракон_Усы
+Face Assets/Goatee	Ресурсы лица/бородка
+Face Assets/Mustache	Лицо/Усы
+Face Assets/Upper_Jaw_Beard	Ресурсы лица/Upper_Jaw_Beard
+Face Assets/Whiskers	Лицо/Усы
+Face Assets/Canine_Nose	Ресурсы лица/Canine_Nose
+Avian Feet	Птичьи ноги
+Bird Tuft Legs	Ноги из птичьего хохолка
+Body Curvy	Тело Пышное
+Body Lean	Тело худощавое
+Body Muscular	Тело мускулистое
+Body Normal	Тело нормальное
+Body Obese	Тело Ожирение
+Breasts Large	Грудь большая
+Breasts Small	Грудь маленькая
+Butt Large	Попа большая
+Butt Small	Попка маленькая
+Butthole Donut	Пончик с попкой
+Butthole Normal	жопа нормальная
+Butthole Vertical	Очко вертикальное
+Chest Large	Сундук Большой
+Chest Small	Грудь маленькая
+Cloven Hooves	Раздвоенные копыта
+Default Eyebrows	Брови по умолчанию
+Thick Eyebrows	Густые брови
+Thin Eyebrows	Тонкие брови
+Face Full	Лицо Полное
+Human Feet	Человеческие ноги
+Legs Thick	Ноги толстые
+Legs Thin	Ноги тонкие
+Maw Chompy	Мо Чомпи
+Maw Crocodillian	Моу крокодиллиан
+Maw Droopy	Мо Друпи
+Maw Equine	Моу Лошадь
+Maw Feline	Мо Кошачья
+Maw Pointed	Моу остроконечная
+Maw Reptillian	Моу Рептилия
+Mouth Open	Рот открыт
+Muscle Gut	Мышцы Кишка
+Muscles Large	Мышцы большие
+Muscles Small	Мышцы маленькие
+Muzzle Bat	Морда летучая мышь
+Muzzle Bear	Морда медведя
+Muzzle Canine	Морда Собачья
+Muzzle Deer	Морда оленя
+Muzzle Equine	Морда Лошадиная
+Muzzle Feline	Морда Кошачий
+Muzzle Otter	Морда выдры
+Muzzle Pig	Морда Свиньи
+Muzzle Sergal	Морда Сергал
+Muzzle Shark	Морда Акула
+Paw Claws	Когти лапы
+Raptor Feet	Ноги ящера
+Vagina Large	Вагина большая
+Vagina Small	Вагина маленькая
+Default Doggo	Стандартный Догго
+Back and Thighs	Спина и бедра
+Body Albedo Base	База альбедо тела
+Body Albedo Curvy	Тело Альбедо Пышное
+Body Albedo Muscular	Тело Альбедо Мускулистое
+Body Albedo Obese	Тело Альбедо Ожирение
+Body AO Base	Тело АО База
+Body AO Curvy	Тело АО Пышное
+Body AO Muscular	Тело АО Мускулистое
+Body AO Obese	Тело АО Ожирение
+Full Arm (Sharp)	Полная рука (острая)
+Full Arm (Soft)	Полный рукав (мягкий)
+Full Leg	Полная нога
+Half Arm (Sharp)	Полурука (острая)
+Half Arm (Soft)	Половина руки (мягкая)
+Quarter Leg	Четверть ноги
+CanineNose Albedo Base	База альбедо CanineNose
+CanineNose AO Base	База АО CanineNose
+BirdHead Albedo Base	База Альбедо BirdHead
+BirdHead Albedo Fat	Птичья Голова Альбедо Жирная
+BirdHead Albedo JawLarge	ПтицаГолова Альбедо ЧелюстьБольшая
+BirdHead Albedo Old	Птичья Голова Альбедо Старый
+BirdHead AO Base	База АО «БёрдХед»
+BirdHead AO Fat	BirdHead AO Жир
+BirdHead AO JawLarge	BirdHead AO JawLarge
+BirdHead AO Old	BirdHead АО Старый
+Head Albedo Base	Глава базы Альбедо
+Head Albedo Fat	Голова Альбедо Жирная
+Head Albedo JawLarge	Голова Альбедо ЧелюстьБольшая
+Head Albedo LizardNose	Голова Альбедо ЯщерицаНос
+Head Albedo Old	Голова Альбедо Старая
+Head AO Base	Начальник базы АО
+Head AO Fat	Начальник АО Фат
+Head AO JawLarge	Руководитель АО «ДжавЛардж»
+Head AO LizardNose	Руководитель АО ЯщерицаНос
+Head AO Old	Начальник АО Старый
+Head Mask LizardNose	Маска на голову ЯщерицаНос
+BirdHead Mask Beak	Птичья Голова Маска Клюв
+BirdHead Mask Nose	Птичья Голова Маска Нос
+Body Normal Base	Тело Нормальная База
+Body Normal Curvy	Тело Нормальное Пышное
+Body Normal Muscular	Тело Нормальное Мускулистое
+Body Normal Obese	Тело Нормальное Ожирение
+CanineNose Normal Base	CanineNose Normal Base
+BirdHead Normal Base	Обычная база BirdHead
+BirdHead Normal Fat	BirdHead нормальный жир
+BirdHead Normal JawLarge	BirdHead Нормальная ЧелюстьБольшая
+BirdHead Normal Old	BirdHead Обычный Старый
+Head Normal Base	Голова Нормальная База
+Head Normal Fat	Голова Нормальный Толстый
+Head Normal JawLarge	Голова Нормальная ЧелюстьБольшая
+Head Normal LizardNose	Голова Нормальная ЯщерицаНос
+Head Normal Old	Голова Нормальная Старая
+My Ground Type	Мой тип грунта
+Pants Long Jeans Normal	Брюки Длинные Джинсы Нормальные
+Pants Long Jeans Albedo	Брюки Длинные джинсы Альбедо
+Pants Long Normal Normal	Брюки Длинные Нормальные Нормальные
+Pants Long Normal_Albedo	Длинные штаны Normal_Albedo
+Pants Shorts Normal	Брюки Шорты Нормальные
+Pants Shorts Albedo	Штаны Шорты Альбедо
+Gums Color	Цвет десен
+Teeth Color	Цвет зубов
+Tongue Color	Цвет языка
+Quiet connection	Тихая связь
+Lying on back	Лежа на спине
+Paired montages	Парные монтажи
+Crouch Fixture	Крепление Крауча
+Intimacy Montages	Интимные Монтажи
+Unequal Clip Fixture	Неравномерное зажимное приспособление
+Explore moments, animations and dialogue with the cast.	Исследуйте моменты, анимацию и диалоги с актерами.
+MODEL VIEWER	ПРОСМОТР МОДЕЛИ
+♥ SUPPORT US	♥ ПОДДЕРЖИТЕ НАС
+⌂ HOME	⌂ ДОМ
+⚙ SETTINGS	⚙ НАСТРОЙКИ
+○ EXIT	○ ВЫХОД
+STORY MODE	СЮЖЕТНЫЙ РЕЖИМ
+SANDBOX MODE	РЕЖИМ Песочницы
+Explore club Amorous with your OC before diving into the full game.	Исследуйте клуб Amorous вместе со своим OC, прежде чем погрузиться в полную версию игры.
+CHARACTER CREATOR	СОЗДАТЕЛЬ ПЕРСОНАЖА
+SETTINGS	НАСТРОЙКИ
+Full Body	Все тело
+You can punch people — just be careful who you tick off!	Вы можете ударить людей, но будьте осторожны, кого ставите галочку!
+Not everyone takes a punch lightly... consequences may follow!	Не все относятся к удару легкомысленно... последствия могут последовать!
+The Character Creator is super powerful — dive in and let your imagination go wild!	Редактор персонажей очень мощный — погрузитесь в него и дайте волю своему воображению!
+The club is packed with things to do — try everything!	В клубе полно развлечений — попробуйте все!
+You never know what you’ll discover or who you’ll meet.	Никогда не знаешь, что откроешь и с кем встретишь.
+Love the game? Check out the ‘Support Us’ section and drop a rating on itch.io!	Нравится игра? Загляните в раздел «Поддержите нас» и поставьте оценку на itch.io!
+Drink responsibly — moderation is key! Too much of anything can have... interesting side effects.	Пейте ответственно — умеренность является ключевым моментом! Слишком много всего может иметь... интересные побочные эффекты.
+Instruction List 1	Список инструкций 1
+Combo 1	Комбо 1
+Combo 2	Комбо 2
+Combo 3	Комбо 3
+Down Trodden	Даун Тродден
+"- Chance for bike be stolen (If owned)
+- <sprite=""StatsEmoji"" name=""inventory""> reduced by 2
+- <sprite=""StatsEmoji"" name=""stamina""> reduced by 2
+- Cannot train or work from home
+- Cannot advance certain date paths that require a visit to your home"	"- Велосипед могут украсть (если он у тебя есть)
+- <sprite=""StatsEmoji"" name=""inventory""> уменьшается на 2
+- <sprite=""StatsEmoji"" name=""stamina""> уменьшается на 2
+- Нельзя тренироваться и работать дома
+- Некоторые ветки свиданий требуют посещения дома и недоступны"
+"+ Unlocks the ability to buy a car
++ <sprite=""StatsEmoji"" name=""inventory""> expanded by 2 slots
++ 2 <sprite=""StatsEmoji"" name=""stamina""> bar segments
++ Unlock certain date paths"	"+ Открывает возможность купить машину
++ <sprite=""StatsEmoji"" name=""inventory""> увеличивается на 2 ячейки
++ +2 сегмента шкалы <sprite=""StatsEmoji"" name=""stamina"">
++ Открывает некоторые ветки свиданий"
+Nosey Parents	Любопытные родители
+"- Cannot do activities past 9pm on weekdays
+- Chance to consume x2 <sprite=""StatsEmoji"" name=""stamina""> initiating tasks at home"	"- По будням нельзя заниматься делами после 21:00
+- При начале дел дома есть шанс потратить вдвое больше <sprite=""StatsEmoji"" name=""stamina"">"
+Self Made	Ручной работы
+"+ Can do advanced training from home
++ <sprite=""StatsEmoji"" name=""inventory""> by 2 slots
++ 2 additional <sprite=""StatsEmoji"" name=""stamina""> bar segments"	"+ Можно проходить продвинутое обучение дома
++ <sprite=""StatsEmoji"" name=""inventory""> увеличивается на 2 ячейки
++ 2 дополнительных сегмента шкалы <sprite=""StatsEmoji"" name=""stamina"">"
+White Picket Fence	Белый частокол
+"+ Can do intermediate training from home
++ <sprite=""StatsEmoji"" name=""inventory""> by 2 slots
++ 2 <sprite=""StatsEmoji"" name=""stamina""> bar segments
++ Bonus score to dates that occur from home"	"+ Можно проходить промежуточное обучение дома
++ <sprite=""StatsEmoji"" name=""inventory""> увеличивается на 2 ячейки
++ 2 сегмента шкалы <sprite=""StatsEmoji"" name=""stamina"">
++ Бонус к очкам за свидания дома"
+Default Amorous Perks	Любовные перки по умолчанию
+On Start Conversation	При начале разговора
+Fade In Signal	Затухание сигнала
+Fade Out Signal	Затухание сигнала
+Quick Fade Transition	Быстрый переход затухания
+Fly Up	Взлететь вверх
+Fly Down	Лететь вниз
+Open Console	Открыть консоль
+UI Mode Detection	Обнаружение режима пользовательского интерфейса
+On Scene Load	При загрузке сцены
+Keyboard Event System	Система событий клавиатуры
+UI MODE STARTUP (LEGACY UI MODE BEFORE INTERFACE DIRECTOR)	ЗАПУСК РЕЖИМА UI (СТАРЫЙ РЕЖИМ UI ДО INTERFACE DIRECTOR)
+If a game manager doesnt exit, destroy it	Если игровой менеджер не выходит, уничтожьте его.
+Show FPS	Показать ФПС
+Load Settings	Загрузить настройки
+Quest Notifications	Уведомления о квестах
+Check if player is in overworld	Проверьте, находится ли игрок в другом мире
+Render Stats Command	Команда статистики рендеринга
+Conditions Group	Группа условий
+virtual cursor has its own event system, so enable this one when the virtual cursor is not enabled	виртуальный курсор имеет собственную систему событий, поэтому включите ее, когда виртуальный курсор не включен.
+enable graphy	включить графику
+disable graphy	отключить графику
+Check Conditions	Проверить условия
+"Task Complete: """	"Задача выполнена: """
+On console close signal	По сигналу закрытия консоли
+"New Journal Entry: """	Новая запись в журнале: «
+"Quest Complete: """	"Квест выполнен: """
+HUD Visibility Behaviour	Поведение видимости HUD
+Show Pause Menu	Показать меню паузы
+Hide Pause Menu	Скрыть меню паузы
+On Finish Dialogue	По завершении диалога
+On Actor Start Dialogue Line	Диалоговая строка в начале актера
+Set First Person Camera when starting any major dialogue	Установите камеру от первого лица при запуске любого важного диалога.
+Enable Dialogue Post Processing when starting any dialogue	Включить постобработку диалога при запуске любого диалога
+Fly System	Летающая система
+on start fly	на старте летать
+on exit fly	на выезде летать
+Close smartphone	Закрыть смартфон
+On Open Smartphone	На открытом смартфоне
+Close Smartphone	Закрыть смартфон
+Reduces the negative effects of the Lust meter. High Abstinence gives the player the willpower to control their carnal desires instead of it controlling them. Low abstinence can consume the players time and may prematurely end intimate encounters.	Уменьшает негативные эффекты счетчика похоти. Высокое воздержание дает игроку силу воли контролировать свои плотские желания, а не контролировать их. Недостаточное воздержание может отнимать у игроков время и преждевременно прекращать интимные встречи.
+Reflects the players income level and total networth. High Affluence allows the player to enter MVP events and high cost perks and upgrades. Some dateable characters expect a certain level of affluence to date them and keep up with their lifestyle. You can start the game with a better job at the cost of other attributes.	Отражает уровень дохода игроков и общую чистую стоимость. Высокий достаток позволяет игроку участвовать в мероприятиях MVP, а также получать дорогостоящие льготы и улучшения. Некоторые персонажи, с которыми можно встречаться, ожидают определенного уровня достатка, чтобы встречаться с ними и поддерживать их образ жизни. Вы можете начать игру с лучшей работой за счет других атрибутов.
+Effects extroverted activities and pickup game. High confidence increases the success rate of new jobs, promotions and risky dialogue options (Like asking for sex earlier than intended), may be overbearing to some characters.	Воздействует на экстравертную деятельность и пикап-игру. Высокая уверенность увеличивает вероятность успеха при получении новой работы, повышении по службе и рискованных вариантах диалога (например, предложение секса раньше, чем предполагалось), может быть утомительным для некоторых персонажей.
+Effects Physical, Food and Sleep Activities. High Health allows the player to have longer days, squeezing in time for more activities. Attractive to fit characters. Has a lesser impact on dialogue options.	Влияние на физическую, пищевую и сонную деятельность. Высокое здоровье позволяет игроку иметь более длинные дни, экономя время для большего количества занятий. Привлекательно подходит персонажам. Оказывает меньшее влияние на варианты диалога.
+Attribute Name	Имя атрибута
+Effects Study, Income and Scientific activities. High Int optimizes the time mundane activities take. Intelligent players can Min/Max their stats faster. Int checks are necessary for the highest income jobs.	Исследование эффектов, доходов и научной деятельности. High Int оптимизирует время, затрачиваемое на повседневные дела. Умные игроки могут быстрее минимизировать/максировать свою статистику. Внутренние проверки необходимы для рабочих мест с самым высоким доходом.
+Max Energy	Макс. энергия
+Effects spiritual, altruistic and abstract activities. High Mindfulness can offer more romantic points per date (Date EXP) and will reveal personality stats of your date by selecting unique, emotional dialogue responses. May be offputting to more emotionally distant characters who need more time to open up.	Влияет на духовные, альтруистические и абстрактные занятия. Высокая Осознанность приносит больше очков романтики за свидание и раскрывает черты партнёра при выборе особых эмоциональных реплик. Может оттолкнуть эмоционально закрытых персонажей, которым нужно больше времени, чтобы раскрыться.
+Reflects the players achievements and status within the city. Maintaining friendships, acting charitable and participating in community events will positively impact the players rep. A low renown makes the player appear creepy, possibly criminal, hurting employment and date opportunities.	Отражает достижения и статус игроков в городе. Поддержание дружеских отношений, благотворительность и участие в общественных мероприятиях положительно повлияют на репутацию игроков. Низкая известность делает игрока жутким, возможно, преступником, что ухудшает возможности трудоустройства и свиданий.
+Effects Endurance Activities and how many actions the player can perform in one day. High Stamina makes high risk/reward activities more manageable and can let the player date more than one character in a single day. Has no effect on dialogue.	Эффекты. Выносливость. Действия и количество действий, которые игрок может выполнить за один день. Высокая выносливость делает действия с высоким риском и вознаграждением более управляемыми и позволяет игроку встречаться с более чем одним персонажем за один день. Не влияет на диалог.
+Abstinence XP	Воздержание XP
+Affluence XP	Опыт богатства
+table.current[source.stat[Abstinence-XP]] + table.next[source.stat[Abstinence-XP]]	table.current[source.stat[Abstinence-XP]] + table.next[source.stat[Abstinence-XP]]
+table.current[source.stat[Affluence-XP]] + table.next[source.stat[Affluence-XP]]	table.current[source.stat[Affluence-XP]] + table.next[source.stat[Affluence-XP]]
+table.current[source.stat[Confidence-XP]] + table.next[source.stat[Confidence-XP]]	table.current[source.stat[Confidence-XP]] + table.next[source.stat[Confidence-XP]]
+table.current[source.stat[Health-XP]] + table.next[source.stat[Health-XP]]	table.current[source.stat[Health-XP]] + table.next[source.stat[Health-XP]]
+table.current[source.stat[Intellect-XP]] + table.next[source.stat[Intellect-XP]]	table.current[source.stat[Intellect-XP]] + table.next[source.stat[Intellect-XP]]
+table.current[source.stat[Mindfullness-XP]] + table.next[source.stat[Mindfullness-XP]]	table.current[source.stat[Mindfullness-XP]] + table.next[source.stat[Mindfullness-XP]]
+table.current[source.stat[Renown-XP]] + table.next[source.stat[Renown-XP]]	table.current[source.stat[Renown-XP]] + table.next[source.stat[Renown-XP]]
+table.current[source.stat[Stamina-XP]] + table.next[source.stat[Stamina-XP]]	table.current[source.stat[Stamina-XP]] + table.next[source.stat[Stamina-XP]]
+Health XP	Здоровье XP
+Intellect XP	Интеллект XP
+Mindfullness XP	Опыт осознанности
+Renown XP	Опыт славы
+Stamina XP	Опыт выносливости
+Assets/Game/Models/Amorous 2_Base_Model_ClothingUpdate.prefab	Активы/Игра/Модели/Любовные 2_Base_Model_ClothingUpdate.prefab
+animeace2_reg SDF	анимеace2_reg SDF
+Anime Ace 2.0 BB	Аниме Эйс 2.0 ББ
+CREABBB_ SDF	CREABBB_ SDF
+CreativeBlock BB	КреативБлок ББ
+Protective items that are worn	Защитные предметы, которые носят
+Items that can be equipped	Предметы, которые можно экипировать
+Protective items that are placed over the head	Защитные предметы, надеваемые на голову
+Items that are used to create new items	Предметы, которые используются для создания новых предметов.
+Left Hand	Левая рука
+Items that can be equipped on the left hand	Предметы, которые можно надеть на левую руку
+Right Hand	Правая рука
+Items that can be equipped on the right hand	Предметы, которые можно надеть на правую руку
+Items that can be attached to other items to enhance them	Предметы, которые можно прикреплять к другим предметам для их улучшения.
+Fly Free Locomotion State	Состояние свободного передвижения
+Fly Locomotion State	Состояние передвижения в полете
+Circular Timing	Круговой тайминг
+Linear Timing	Линейное время
+Hold Charge	Удержание заряда
+Alternating Inputs	Альтернативные входы
+Input Sequence	Входная последовательность
+Balance Tracking	Отслеживание баланса
+Event Name	Название события
+Detailed description of the daily event...	Подробное описание ежедневного мероприятия...
+◯ EXIT	◯ ВЫХОД
+Previous cards	Предыдущие карты
+Next cards	Следующие карты
+JANUARY 2025	ЯНВАРЬ 2025 ГОДА
+GPU: Graphics Card Name	Графический процессор: имя видеокарты
+Screen: ####x####@##Hz	Экран: ####x####@##Гц
+CPU: Processor Model [# cores]	ЦП: Модель процессора [# cores]
+Graphics API: Graphics API version [level ##]	Графический API: версия Графического API [level ##]
+Window: ####x####@##Hz[###dpi]	Окно: ####x####@##Гц[###dpi]
+RAM: #### MB	ОЗУ: #### МБ
+VRAM: ####MB. Max texture size: ####px. Shader level: ##	Видеопамять: ####МБ. Максимальный размер текстуры: ####px. Уровень шейдера: ##
+OS: OS Version [Platform]	ОС: Версия ОС [Platform]
+Button title	Название кнопки
+Realtime reflections	Отражения в реальном времени
+This makes the Reflection Probe capture a view of the Scene in real time.	Благодаря этому зонд отражения захватывает вид сцены в реальном времени.
+Dev Console	Консоль разработчика
+Quick swap	Быстрая замена
+Wanna quick switch between weapons? Check this.	Хотите быстро переключаться между оружием? Проверьте это.
+Soft particles	Мягкие частицы
+Soft particle rendering is a technique for eliminating hard edges when a billboard intersects the opaque scene.	Рендеринг мягких частиц — это метод устранения резких краев, когда рекламный щит пересекает непрозрачную сцену.
+UI & HUD	Пользовательский интерфейс и интерфейс
+Draw Distance	Расстояние рисования
+Motion blur	Размытие в движении
+Seriously, keep this turned off in most cases. Thank me later.	Серьезно, в большинстве случаев держите это отключенным. Спасибо мне позже.
+Available Points:	Доступные баллы:
+System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089	System.Single, mscorlib, версия = 4.0.0.0, культура = нейтральная, PublicKeyToken = b77a5c561934e089
+Game.Core.Scripts.Binding.GameCreatorPropertyHost, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	Game.Core.Scripts.Binding.GameCreatorPropertyHost, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+Enable subtitles	Включить субтитры
+Enable or disable subtitles in game and cutscenes.	Включите или отключите субтитры в игре и роликах.
+Stat Name	Имя статистики
+GameCreator.Runtime.Inventory.UnityUI.SelectedCellUI, GameCreator.Runtime.Inventory	GameCreator.Runtime.Inventory.UnityUI.SelectedCellUI, GameCreator.Runtime.Inventory
+"<size=150%><voffset=-0.12em><sprite name=""Keyboard/tab""></voffset></size> return"	"<size=150%><voffset=-0.12em><sprite name=""Keyboard/tab""></voffset></size> return"
+Tesint Contact Message	Контактное сообщение Тесинта
+TMPro.TextMeshProUGUI, Unity.TextMeshPro, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	TMPro.TextMeshProUGUI, Unity.TextMeshPro, версия=0.0.0.0, культура=нейтральная, PublicKeyToken=null
+System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089	System.String, mscorlib, версия = 4.0.0.0, культура = нейтральная, PublicKeyToken = b77a5c561934e089
+This effect produces fringes (or feathers) of light extending from the borders of bright areas in an image, contributing to the illusion of an extremely bright light overwhelming the camera or eye capturing the scene.	Этот эффект создает полосы (или перья) света, идущие от границ ярких областей изображения, создавая иллюзию чрезвычайно яркого света, подавляющего камеру или глаз, захватывающий сцену.
+Panel Out	Панельный выход
+Panel In	Панель вход
+{0:b} return	{0:b} возврат
+Description DescriptionDescriptionDescriptionDescriptionDescriptionDescriptionDescriptionDescriptionDescriptionDescriptionDescriptionDescriptionDescriptionDescriptionDescriptionDescriptionDescriptionDescriptionDescriptionDescriptionDescriptionDescriptionDescription	Описание ОписаниеОписаниеОписаниеОписаниеОписаниеОписаниеОписаниеОписаниеОписаниеОписаниеОписаниеОписаниеОписаниеОписаниеОписаниеОписаниеОписаниеОписаниеОписаниеОписаниеОписаниеОписание
+Change the scale of user interface.	Измените масштаб пользовательского интерфейса.
+Testing Player's message	Тестирование сообщения игрока
+GameCreator.Runtime.VisualScripting.Actions, GameCreator.Runtime.Core	GameCreator.Runtime.VisualScripting.Actions, GameCreator.Runtime.Core
+Shadow Res	Теневое разрешение
+Perk Name	Название перка
+"<size=150%><voffset=-0.12em><sprite name=""Keyboard/space""></voffset></size> Apply changes"	"<size=150%><voffset=-0.12em><sprite name=""Keyboard/space""></voffset></size> Применить изменения"
+Track Quest	Трек-квест
+Vehicle sensivity	Чувствительность автомобиля
+Tweak the sensivity for vehicles.	Настройте чувствительность к транспортным средствам.
+Property Name	Имя свойства
+Vehicle Sens	Датчик автомобиля
+Choose the preferred draw distance. Might wanna keep it low if you have a potato.	Выберите дальность прорисовки. На слабом компьютере установите небольшое значение.
+UP ARROW	СТРЕЛКА ВВЕРХ
+Choose the preferred brightness for your monitor.	Выберите предпочтительную яркость для вашего монитора.
+EXIT TO MAIN MENU	ВЫХОД В ГЛАВНОЕ МЕНЮ
+ARE YOU SURE YOU WANT TO EXIT TO MAIN MENU?	ВЫ УВЕРЕНЫ, ЧТО ХОТИТЕ ВЫХОДИТЬ В ГЛАВНОЕ МЕНЮ?
+Choose the preferred FOV. You might wanna increase this if you have a wide monitor.	Выберите угол обзора. На широком мониторе его можно увеличить.
+Task Subtitle	Подзаголовок задачи
+Assets/Game/Core/Characters/Story/Story@Alex Variant.prefab	Активы/Игра/Ядро/Персонажи/История/История@Алекс Variant.prefab
+Default Toast	Тост по умолчанию
+Exit to Main Menu	Выход в главное меню
+Look sensivity	Смотри чувствительность
+Tweak the sensivity for looking.	Настройте чувствительность поиска.
+Now Loading	Сейчас загружается
+SELECT A STAT	ВЫБЕРИТЕ СТАТИСТИК
+Choose the preferred shadow mode.	Выберите предпочтительный режим тени.
+Shadow Cascased	Тень Каскасированная
+Saturday, July 1st	Суббота, 1 июля
+Vivamus sagittis lacus vel augue laoreet rutrum faucibus.	Vivamus sagittis lacus vel augue laoreet rutrum faucibus.
+Choose the preferred resoulution. Might wanna use lower settings if you have a potato.	Выберите предпочтительное разрешение. Возможно, вы захотите использовать более низкие настройки, если у вас есть картофель.
+Amorous2.Calendar.UI.CalendarUIController, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	Amorous2.Calendar.UI.CalendarUIController, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.CanvasGroup, UnityEngine.UIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.CanvasGroup, UnityEngine.UIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+Lorem ipsum dolor sit amet, consectetur adipiscing elita.	Lorem ipsum dolor sit amet, consectetur adipiscing elita.
+If the V-Sync is turned off, gamers might obtain a higher frame rate but this action may introduce artifacts in the game.	Если вертикальная синхронизация отключена, геймеры могут получить более высокую частоту кадров, но это действие может привести к появлению артефактов в игре.
+Quick Swap	Быстрая замена
+KEY BINDINGS	ПРИВЯЗКИ КЛЮЧЕЙ
+Initializing the scene, please wait...	Инициализация сцены, пожалуйста, подождите...
+NAME OF ITEM	НАЗВАНИЕ ПУНКТА
+Quest Name	Название квеста
+"Post-processing is the final pass of visual effects applied to each frame after the scene is rendered.
+It enhances look and readability."	"Постобработка — это финальный этап обработки визуальных эффектов, применяемых к каждому кадру после рендеринга сцены.
+Это улучшает внешний вид и читабельность."
+Anisotropic Filtering	Анизотропная фильтрация
+Shadow cascades	Теневые каскады
+Choose the preferred shadow cascades.	Выбирайте предпочтительные каскады теней.
+Look Sens	Смотри Сенс
+Enable or disable in-game tutorials that tries to teach you something about the game.	Включите или отключите внутриигровые обучающие программы, которые пытаются научить вас чему-то об игре.
+Task Name	Имя задачи
+Enable or disable in-game HUD. You won't able to see any HUD element at all.	Включите или отключите внутриигровой HUD. Вы вообще не сможете увидеть ни одного элемента HUD.
+{0:b} Apply changes	{0:b} Применить изменения
+LEFT CTRL	ЛЕВЫЙ CTRL
+Just for testing and fun. Don't go too deep if you're not familiar with this.	Просто для тестирования и развлечения. Не углубляйтесь, если вы с этим не знакомы.
+Master volume	Основной объем
+Tweak the sensivity for aiming.	Настройте чувствительность прицеливания.
+Tutorial Header	Заголовок руководства
+Music volume	Громкость музыки
+Choose your preferred language.	Выберите предпочитаемый язык.
+Tutorial Content	Содержание урока
+VR: [Active: ####] (####*2)x####@##Hz	VR: [Active: ####] (####*2)x####@##Гц
+GO HOME AND SLEEP?	ПОЙТИ ДОМОЙ И СПАТЬ?
+Want to end the day and go home to sleep?	Хотите закончить день и пойти домой спать?
+Not yet!	Еще нет!
+This app will become available after you complete the tutorial.	Это приложение станет доступным после завершения обучения.
+Cras justo odio, dapibus ac facilisis in, egestas eget quam. Nullam id dolor id nibh ultricies vehicula ut id elit.	Cras justo odio, dapibus ac facilisis in, egestas eget quam. Nullam id dolor id nibh ultricies vehicula ut id elit.
+Anisotropic filtering	Анизотропная фильтрация
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.	Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Window mode	Оконный режим
+Choose the preferred window mode. Borderless ftw btw.	Выберите предпочтительный режим окна. Без границ, кстати.
+Selected Quest Name	Название выбранного квеста
+Player Stats	Статистика игрока
+Available Points: 20	Доступные очки: 20
+SFX volume	Громкость звуковых эффектов
+Hover over a button to see the description about them.	Наведите курсор на кнопку, чтобы увидеть ее описание.
+Load Last Checkpoint	Загрузить последнюю контрольную точку
+Aim Sens	Прицел Чувствительность
+LEFT SHIFT	ЛЕВЫЙ СДВИГ
+Soft Particles	Мягкие частицы
+Vivamus sagittis lacus vel augue laoreet rutrum faucibus dolor auctor. Sed posuere consectetur est	Vivamus sagittis lacus vel augue laoreet rutrum faucibus dolor auctor. Sed posuere consectetur est
+Rajdhani-Light SDF	Радждани-Лайт СДФ
+Rajdhani Light	Радждани Лайт
+Idle Fat	Простой жир
+Idle Sassy	Праздный нахальный
+Idle Sexy	праздный сексуальный
+Sex Appeal	Сексапильность
+Head Size	Размер головы
+Height Slider	Ползунок высоты
+Tail Size	Размер хвоста
+Armature/Hips/Tail base	Арматура/Бедра/Опора хвоста
+Wing Size	Размер крыла
+Template Protagonists	Главные герои шаблонов
+Edit Roster	Редактировать состав
+Change NPC Apperances	Изменить внешний вид NPC
+Import (Online)	Импорт (онлайн)
+Community Made Creations	Творения, созданные сообществом
+Import (Local)	Импорт (локальный)
+Upload Saved Character	Загрузить сохраненного персонажа
+Export (Local)	Экспорт (локальный)
+Export Saved Character	Экспорт сохраненного персонажа
+Body Type	Тип кузова
+Examine Chest	Осмотреть сундук
+Examine Left Arm	Осмотрите левую руку
+Examine Right Arm	Осмотрите правую руку
+Examine Left Leg	Осмотреть левую ногу
+Examine Right Leg	Осмотрите правую ногу
+Upper body clothing pieces	Детали одежды для верхней части тела
+Lower body clothing pieces	Детали одежды для нижней части тела
+Idle Animation	Анимация простоя
+BodySlide Placeholder Text	Текст заполнителя BodySlide
+ColorPickOption, Assembly-CSharp	ColorPickOption, Сборка-CSharp
+MultiOptionsComponent, Assembly-CSharp	MultiOptionsComponent, Сборка-CSharp
+Attribute Slider	Ползунок атрибутов
+ColorPickComponent, Assembly-CSharp	ColorPickComponent, Сборка-CSharp
+Layer Name	Имя слоя
+Attribute Placeholder Text	Текст заполнителя атрибута
+GameCreator.Runtime.Variables.LocalNameVariables, GameCreator.Runtime.Core, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	GameCreator.Runtime.Variables.LocalNameVariables, GameCreator.Runtime.Core, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null	UnityEngine.GameObject, UnityEngine.CoreModule, Версия=0.0.0.0, Культура=нейтральная, PublicKeyToken=null
+System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089	System.Boolean, mscorlib, версия = 4.0.0.0, культура = нейтральная, PublicKeyToken = b77a5c561934e089
+Item Name	Название предмета
+Press [TAB] to leave shop	Нажмите [TAB], чтобы выйти из магазина.
+Take all	Возьмите все
+Lorem ipsum dolor sit amet, consectetur adipiscing elit	Lorem ipsum dolor sit amet, consectetur adipiscing elit
+Store all	Хранить все
+Amorous 2 • Model Viewer	Любовь 2 • Просмотр моделей
+4 / 4 UNLOCKED	4 / 4 РАЗБЛОКИРОВАНО
+✕ BACK	✕ НАЗАД
+▶ Coby	▶ Коби
+• Yuki	• Юки
+• Bram	• Брэм
+• Skye	• Скай
+▶ Animation 1	▶ Анимация 1
+• Animation 2	• Анимация 2
+• Animation 3	• Анимация 3
+[ W / S ]	[ W / S ]
+Select Character	Выберите персонажа
+Play Animation	Воспроизвести анимацию
+Background (1, 2, 3)	Фон (1, 2, 3)
+[ LMB Drag ]	[ LMB Drag ]
+[ RMB / MMB Drag ]	[ RMB / MMB Drag ]
+[ Scroll ]	[ Scroll ]
+[ ESC ]	[ ESC ]
+Outfit / Pose:	Наряд/Поза:
+ACTIVE FIGURE	АКТИВНАЯ ФИГУРА
+Click handler for btn-quit	Обработчик кликов для btn-quit
+Click handler for btn-figure-coby	Обработчик кликов для btn-figure-coby
+Click handler for btn-figure-yuki	Обработчик кликов для btn-figure-yuki
+Click handler for btn-figure-bram	Обработчик кликов для btn-figure-bram
+Click handler for btn-figure-skye	Обработчик кликов для btn-figure-skye
+Click handler for btn-anim-1	Обработчик кликов для btn-anim-1
+Click handler for btn-anim-2	Обработчик кликов для btn-anim-2
+Click handler for btn-anim-3	Обработчик кликов для btn-anim-3
+Button action	Действие кнопки
+Coby's tiny detour had palm trees, ocean glare, and roughly a thousand people who all looked rehearsed at being comfortable in public.	Небольшой крюк Коби привёл нас к пальмам, морскому блеску и примерно тысяче людей, которые будто репетировали, как непринуждённо вести себя на публике.
+Music: BeachDay	Музыка: BeachDay
+Location: Busty Beach - Day	Место: Грудастый пляж — день
+Five minutes, tops. I just want you to see the beach before my parents trap you with polite questions.	Пять минут, максимум. Я просто хочу, чтобы ты сходил на пляж, прежде чем мои родители застанут тебя вежливыми вопросами.
+Cash! Look who finally escaped the airport!	Кэш! Только посмотри, кто наконец сбежал из аэропорта!
+Animation: LOAD Cash Right Lifeguard Dom_Wave	Анимация: ЗАГРУЗИТЬ наличные Право Спасатель Dom_Wave
+Fresh meat?	Новенький?
+Tourist meat. Exchange student meat. Friendly meat.	Туристическое мясо. Обмен студенческим мясом. Дружелюбное мясо.
+Relax, feathers. I'm kidding. You alright there, new blood?	Расслабься, перышки. Я шучу. С тобой все в порядке, новая кровь?
+Sorry. Long flight.	Извини. Долгий полет.
+Fair. Coby has a habit of turning arrivals into obstacle courses.	Справедливый. У Коби есть привычка превращать прибывших в полосу препятствий.
+Before I could recover, Coby spotted someone else and made the kind of excited noise that meant my situation was about to get worse.	Прежде чем я успел прийти в себя, Коби заметил кого-то еще и издал такой возбужденный шум, который означал, что мое положение вот-вот ухудшится.
+Animation: LOAD Prisma Left Bikini Sexy_Idle	Анимация: ЗАГРУЗИТЬ Prisma в левом бикини Sexy_Idle
+Prisma! This is the roommate I told you about. She dances at Amorous. Like professionally. Not just the fun kind. Well, it is fun. I mean—	Призма! Это сосед, о котором я тебе говорил. Она танцует в Amorous. Вроде профессионально. Не только веселый вид. Ну, это весело. Я имею в виду-
+Sweetie, breathe before you injure yourself.	Милый, дыши, пока не покалечился.
+Did he kidnap you straight from baggage claim, or did you consent to the tour?	Он похитил вас прямо из зоны выдачи багажа или вы согласились на тур?
+I'm beginning to wonder.	Я начинаю задаваться вопросом.
+Good instincts. Keep those. You'll need them in this city.	Хорошие инстинкты. Держите их. Они понадобятся вам в этом городе.
+The sun, the beach, the confidence — it all hit at once. Coby, can I talk to you for a second?	Солнце, пляж, уверенность — все это сработало одновременно. Коби, могу я поговорить с тобой минутку?
+Animation: CAM PlayerFocus	Анимация: CAM PlayerFocus
+He's just excited.	Он просто взволнован.
+He is. That's the problem and the charm.	Так и есть. В этом одновременно и проблема, и его очарование.
+I kind of wanted to go home.	Мне как-то хотелось домой.
+Then say that before the bird combusts trying to impress you.	Тогда скажи это сейчас, пока птица не сгорела, пытаясь тебя впечатлить.
+I'm still calibrating.	Я все еще калибрую.
+Ha! I like this one. Give them ten minutes and a bottle of water.	Ха! Мне нравится этот. Дайте им десять минут и бутылку воды.
+Is everyone here like this?	Здесь все такие?
+Only the people Coby introduces you to first. He front-loads the weird ones.	Только те люди, с которыми Коби знакомит тебя первым. Он заранее загружает странные вещи.
+Coby followed me away from the beach traffic, still smiling, but finally noticing I wasn't.	Коби последовал за мной в сторону от пляжного движения, все еще улыбаясь, но, наконец, заметив, что это не так.
+Location: Busty Beach - Side Path	Местоположение: Грудастый пляж — боковой путь
+Hey, what's up? You look like you just saw a ghost with abs.	Эй, как жизнь? Ты выглядишь так, словно только что увидел привидение с прессом.
+I need a minute.	Мне нужна минутка.
+Oh. Yeah, okay. Sorry. I got excited and forgot you haven't had the Sundrift splash-zone treatment yet.	Ой. Да, окей. Извини. Я разволновалась и забыла, что ты еще не прошла обработку зон брызг Sundrift.
+Home it is. But for the record, Cash and Prisma both liked you.	Дом это. Но, к сведению, ты понравился Кэшу и Призме.
+Can we unpack first?	Можем ли мы сначала распаковать вещи?
+Right. Luggage. Parents. Normal responsible stuff. I can do normal for like... twenty minutes.	Верно. Багаж. Родители. Обычная ответственная штука. Я могу вести себя нормально примерно... двадцать минут.
+Do you always throw people at strangers?	Вы всегда бросаете людей в незнакомцев?
+Okay, ouch. I was just trying to make your first day fun.	Хорошо, ой. Я просто пытался сделать твой первый день веселым.
+Home it is. I'll try not to introduce you to anyone else with less than five minutes warning.	Дом это. Я постараюсь не знакомить вас с кем-либо еще, предупредив менее чем за пять минут.
+Coby's parents' house looked warmer than I expected. Just lived-in enough to make me aware I was dragging a suitcase into someone else's life.	Дом родителей Коби выглядел теплее, чем я ожидал. Достаточно прожил, чтобы понять, что я тащу чемодан в чужую жизнь.
+Location: Coby House Foyer - Afternoon	Место: фойе дома Коби – после полудня.
+Mom! Dad! We're back!	Мама! Папа! Мы вернулись!
+Welcome. We're happy to have you here. Coby, did you take the beach road?	Добро пожаловать. Мы рады видеть вас здесь. Коби, ты поехал по пляжной дороге?
+Technically all roads are beach roads if the city has enough beach.	Технически все дороги являются пляжными, если в городе достаточно пляжей.
+We just want this summer to be calmer than the last one.	Мы просто хотим, чтобы это лето было спокойнее, чем предыдущее.
+That bar is so low it's practically underground.	Этот бар настолько низок, что практически находится под землей.
+Kidding. Mostly.	Шутя. По большей части.
+His room looked like someone had cleaned it in a panic, then given up and hoped the rest counted as personality.	Его комната выглядела так, будто кто-то в панике убрал ее, а затем сдался и надеялся, что все остальное можно считать личностью.
+Location: Coby Bedroom - Afternoon	Место: Спальня Коби — полдень.
+You can take the bed by the window. Better view, slightly less cursed corner.	Вы можете занять кровать у окна. Лучший обзор, чуть менее проклятый угол.
+For the first time since the airport, the room was quiet enough that I could hear myself think. Unfortunately, most of those thoughts were still about Coby.	Впервые после аэропорта в комнате было достаточно тихо, чтобы я мог слышать свои мысли. К сожалению, большинство этих мыслей все еще были о Коби.
+Thanks for slowing down earlier.	Спасибо, что замедлились раньше.
+Yeah. I can do that. Maybe not perfectly, but I can try.	Ага. Я могу это сделать. Может быть, не идеально, но я могу попробовать.
+"[QUEST: Start, quest_intro_go_to_amorous]
+Get unpacked. Tonight I'll show you Amorous properly. No surprise lifeguards. Probably."	"[QUEST: Start, quest_intro_go_to_amorous]
+Распакуйте вещи. Сегодня вечером я покажу вам Amorous как следует. Неудивительно, что спасатели. Вероятно."
+This is going to take some getting used to.	К этому потребуется некоторое привыкание.
+That's fair. Sundrift kinda hits people in the face before it shakes their hand.	Это справедливо. Sundrift вроде как бьет людей по лицу, прежде чем пожать им руку.
+Get unpacked. Tonight I'll show you Amorous properly. No surprise lifeguards. Probably.	Распакуйте вещи. Сегодня вечером я покажу вам Amorous как следует. Неудивительно, что спасатели. Вероятно.
+Your city is insane.	Ваш город безумен.
+Correct! See, you're learning already.	Правильный! Видишь, ты уже учишься.
+CharacterCreator@Interface Style	Создатель персонажа@Стиль интерфейса
+CharacterCreator@Interface Layout	Создатель персонажа@Макет интерфейса
+Load / Edit a character or create a new one to unlock customization. Choose Set as Player to use a saved character in-game.	Загрузите/отредактируйте персонажа или создайте нового, чтобы разблокировать настройку. Выберите «Назначить игроком», чтобы использовать сохраненного персонажа в игре.
+RESET CATEGORY	СБРОС КАТЕГОРИИ
+RESET ALL	СБРОСИТЬ ВСЕ
+Amorous 2 - Character Creator	Amorous 2 — Создатель персонажей
+UNSAVED CHANGES	НЕСОХРАНЕННЫЕ ИЗМЕНЕНИЯ
+You have unsaved changes on this character. Would you like to save before leaving?	У вас есть несохраненные изменения этого персонажа. Хотите сохраниться перед отъездом?
+Replace this character's saved appearance and painted textures?	Заменить сохранённый внешний вид и раскраску этого персонажа?
+RENAME CHARACTER	ПЕРЕИМЕНОВАТЬ ПЕРСОНАЖА
+Enter a new display name for this character:	Введите новое отображаемое имя для этого персонажа:
+DELETE CHARACTER	УДАЛЕНИЕ ПЕРСОНАЖА
+Are you sure you want to delete this character? This cannot be undone.	Вы уверены, что хотите удалить этого персонажа? Это невозможно отменить.
+RESET ALL CUSTOMIZATION	СБРОСИТЬ ВСЕ НАСТРОЙКИ
+Are you sure you want to reset all parts, colors, and blendshapes to base defaults?	Вы уверены, что хотите сбросить все детали, цвета и формы перехода к базовым значениям по умолчанию?
+Click to rename character	Нажмите, чтобы переименовать персонажа
+About Character Creator V2	О редакторе персонажей V2
+My Characters	Мои персонажи
+Color Studio	Цветовая студия
+Paint Studio	Покрасочная студия
+CAMERA FOCUS	ФОКУСИРОВКА КАМЕРЫ
+Drag to Rotate  |  Scroll to Zoom	Перетащите, чтобы повернуть |  Прокрутите до увеличения
+Left click: Paint	Щелчок левой кнопкой мыши: Краска.
+Right drag / Alt + left drag: Rotate	Перетаскивание вправо/Alt + перетаскивание влево: поворот.
+Scroll: Zoom	Прокрутка: Масштаб
+Updating Character Appearance...	Обновление внешнего вида персонажа...
+CHARACTER CREATOR V2	СОЗДАТЕЛЬ ПЕРСОНАЖЕЙ V2
+NEW ARCHITECTURE	НОВАЯ АРХИТЕКТУРА
+Welcome to the all-new Character Creator V2! The creator has been rebuilt from the ground up for superior visual fidelity, flexibility, and polish.	Добро пожаловать в совершенно новый редактор персонажей V2! Программа Creator была переработана с нуля для обеспечения превосходной визуальной точности, гибкости и полировки.
+• Deprecated Legacy V1: The previous character creation system is now deprecated in favor of this modern pipeline.	• Устаревшее наследие V1: предыдущая система создания персонажей теперь устарела в пользу этой современной системы.
+• Real-Time 3D Preview: Orbit camera controls, dynamic visemes, and live lighting.	• Предварительный просмотр в 3D-режиме в реальном времени: управление орбитальной камерой, динамические виземы и живое освещение.
+• Morph Customization: Continuous shape keys for body proportions, muzzle, ears, and expressions.	• Настройка морфа: непрерывные клавиши формы для пропорций тела, морды, ушей и выражений лица.
+• Multi-Layer Paint Studio: Layer masks, pattern decals, and advanced blending modes.	• Multi-Layer Paint Studio: маски слоев, узорные наклейки и расширенные режимы наложения.
+• Robust Persistence: Multiple save slots, seamless import of legacy saves, and full Undo/Redo.	• Надежная устойчивость: несколько слотов для сохранения, плавный импорт устаревших сохранений и полная отмена/повтор действия.
+Let's Create!	Давайте творить!
+Overwrite Save	Перезаписать Сохранить
+Save Name	Сохранить имя
+Delete Permanently	Удалить навсегда
+Reset Everything	Сбросить все
+New Character	Новый персонаж
+Body & Anatomy	Тело и анатомия
+Head & Face	Голова и Лицо
+Eyes & Brows	Глаза и брови
+Hair & Mane	Волосы и грива
+BODY CUSTOMIZATION	ПЕРСОНАЛИЗАЦИЯ ТЕЛА
+Select body parts and shapes	Выберите части тела и формы
+PARTS & SHAPES	ЧАСТИ И ФОРМЫ
+BLENDSHAPES & MORPHS	СМЕШАННЫЕ ФОРМЫ И МОРФЫ
+Part Target	Часть цели
+MY SAVED CHARACTERS	МОИ СОХРАНЕННЫЕ ПЕРСОНАЖИ
+0 characters saved	0 символов сохранено
+CREATE NEW CHARACTER	СОЗДАТЬ НОВОГО ПЕРСОНАЖА
+Character Templates	Шаблоны персонажей
+Arms & Hands	Руки и руки
+Genitals & Base	Гениталии и база
+Head Shape	Форма головы
+Muzzle & Snout	Морда и морда
+Nose & Cheeks	Нос и Щеки
+Eyes & Iris	Глаза и радужная оболочка
+Front Hair & Bangs	Передние волосы и челка
+Back Hair	Волосы на спине
+Manes & Fluff	Грива и пух
+Bottoms & Pants	Низ и брюки
+Underwear & Base	Нижнее белье и база
+Horns & Antlers	Рога и рога
+Wings & Back	Крылья и спина
+Option Name	Название опции
+Click handler for btn-back	Обработчик кликов для btn-back
+Click handler for btn-undo	Обработчик кликов для кнопки отмены
+Click handler for btn-redo	Обработчик кликов для btn-redo
+Click handler for btn-save	Обработчик кликов для btn-save
+Click handler for btn-done	Обработчик кликов для btn-done
+Click handler for btn-cat-library	Обработчик кликов для btn-cat-library
+Click handler for btn-cat-body	Обработчик кликов для btn-cat-body
+Click handler for btn-subcat-body-templates	Обработчик кликов для шаблонов btn-subcat-body-template
+Click handler for btn-subcat-body-shape	Обработчик кликов для btn-subcat-body-shape
+Click handler for btn-subcat-body-torso	Обработчик кликов для btn-subcat-body-torso
+Click handler for btn-subcat-body-arms	Обработчик кликов для btn-subcat-body-arms
+Click handler for btn-subcat-body-legs	Обработчик кликов для btn-subcat-body-legs
+Click handler for btn-subcat-body-feet	Обработчик кликов для btn-subcat-body-feet
+Click handler for btn-subcat-body-genitals	Обработчик кликов для btn-subcat-body-genitals
+Click handler for btn-cat-head	Обработчик кликов для btn-cat-head
+Click handler for btn-subcat-head-shape	Обработчик кликов для btn-subcat-head-shape
+Click handler for btn-subcat-head-ears	Обработчик кликов для btn-subcat-head-ears
+Click handler for btn-subcat-head-muzzle	Обработчик кликов для btn-subcat-head-muzzle
+Click handler for btn-subcat-head-mouth	Обработчик кликов для btn-subcat-head-mouth
+Click handler for btn-subcat-head-nose	Обработчик кликов для btn-subcat-head-nose
+Click handler for btn-cat-eyes	Обработчик кликов для btn-cat-eyes
+Click handler for btn-subcat-eyes-eyes	Обработчик кликов для btn-subcat-eyes-eyes
+Click handler for btn-subcat-eyes-brows	Обработчик кликов для btn-subcat-eyes-brows
+Click handler for btn-subcat-eyes-lashes	Обработчик кликов для btn-subcat-eyes-lashes
+Click handler for btn-cat-hair	Обработчик кликов для btn-cat-hair
+Click handler for btn-subcat-hair-front	Обработчик кликов для btn-subcat-hair-front
+Click handler for btn-subcat-hair-back	Обработчик кликов для btn-subcat-hair-back
+Click handler for btn-subcat-hair-fluff	Обработчик кликов для btn-subcat-hair-fuff
+Click handler for btn-cat-clothing	Обработчик кликов для btn-cat-clothing
+Click handler for btn-subcat-clothing-tops	Обработчик кликов для btn-subcat-clothing-tops
+Click handler for btn-subcat-clothing-bottoms	Обработчик кликов для btn-subcat-clothing-bottoms
+Click handler for btn-subcat-clothing-base	Обработчик кликов для btn-subcat-clothing-base
+Click handler for btn-cat-accessories	Обработчик кликов для btn-cat-accessories
+Click handler for btn-subcat-accessories-horns	Обработчик кликов для btn-subcat-accessories-horns
+Click handler for btn-subcat-accessories-tails	Обработчик кликов для btn-subcat-accessories-tails
+Click handler for btn-subcat-accessories-wings	Обработчик кликов для btn-subcat-accessories-wings
+Click handler for btn-cat-colors	Обработчик кликов для btn-cat-colors
+Click handler for btn-frame-body	Обработчик кликов для btn-frame-body
+Click handler for btn-frame-head	Обработчик кликов для btn-frame-head
+Click handler for btn-frame-eyes	Обработчик кликов для btn-frame-eyes
+Click handler for btn-frame-hair	Обработчик кликов для btn-frame-hair
+Click handler for btn-frame-torso	Обработчик кликов для btn-frame-torso
+Click handler for btn-frame-legs	Обработчик кликов для btn-frame-legs
+Click handler for btn-frame-feet	Обработчик кликов для btn-frame-feet
+Click handler for btn-frame-reset	Обработчик кликов для btn-frame-reset
+Click handler for btn-tab-items	Обработчик кликов для btn-tab-items
+Click handler for btn-tab-morphs	Обработчик кликов для btn-tab-morphs
+Click handler for btn-tab-styling	Обработчик кликов для оформления btn-tab-styling
+Click handler for btn-tab-paint	Обработчик кликов для btn-tab-paint
+Click handler for btn-lib-new-char	Обработчик кликов для btn-lib-new-char
+Click handler for btn-lib-close	Обработчик кликов для btn-lib-close
+Click handler for btn-randomize	Обработчик кликов для btn-randomize
+Click handler for btn-reset-category	Обработчик кликов для категории btn-reset
+Click handler for btn-reset-all	Обработчик кликов для btn-reset-all
+Click handler for btn-modal-save	Обработчик кликов для btn-modal-save
+Click handler for btn-modal-discard	Обработчик кликов для btn-modal-discard
+Click handler for btn-modal-cancel	Обработчик кликов для btn-modal-cancel
+Click handler for btn-modal-rename-confirm	Обработчик кликов для btn-modal-rename-confirm
+Click handler for btn-modal-rename-cancel	Обработчик кликов для btn-modal-rename-cancel
+Click handler for btn-modal-delete-confirm	Обработчик кликов для btn-modal-delete-confirm
+Click handler for btn-modal-delete-cancel	Обработчик кликов для btn-modal-delete-cancel
+Click handler for btn-modal-reset-confirm	Обработчик кликов для btn-modal-reset-confirm
+Click handler for btn-modal-reset-cancel	Обработчик кликов для btn-modal-reset-cancel
+Rajdhani-Bold SDF Outline	Радждани-Жирный контур SDF
+Demo Profile	Демо-профиль
+Flip (A)	Перевернуть (А)
+Flop (B)	Флоп (Б)
+Testing Dialogue	Диалог тестирования
+UnityEngine.UI.Selectable, UnityEngine.UI	UnityEngine.UI.Выбираемый, UnityEngine.UI
+Hello choice!	Привет, выбор!
+Global Volume Profile	Глобальный профиль объема
+New Cloud Shadows Profile	Новый профиль Cloud Shadows
+Background Index	Индекс фона
+hi im citrine	Привет, я Цитрин.
+im seth	Я Сет.
+im violet	мне фиолетово
+hi guys! how ya doing?	Привет, ребята! как дела?
+im gud	я хорошо
+ye me too	ты, я тоже
+Is Local Player	Является локальным игроком
+Received!	Полученный!
